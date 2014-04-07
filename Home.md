@@ -1,0 +1,1 @@
+Welcome to the nintendo_dwc_emulator wiki!
