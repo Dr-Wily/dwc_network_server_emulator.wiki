@@ -1,3 +1,9 @@
+Matchmaking is being worked on at the moment and so it may not work properly with many games at the moment.  
+  
+Wikipedia contains an outdated list of WFC compatible games that can be tested: http://en.wikipedia.org/wiki/List_of_Nintendo_DS_Wi-Fi_Connection_games  
+  
+Please note that any game that require additional game-specific servers will not work or will have missing/limited functionality including but not limited to things such as leaderboards or user-created content. Those are outside of the scope of this server but contributions to include support for those games are more than welcome.
+  
 The following games have been tested with varying results.  
   
 ### **Nintendo DS**  
@@ -10,9 +16,3 @@ Tetris DS (U) - Matchmaking and friend games works. Has an additional HTTP serve
   
 ### **Wii**  
 Mario Kart Wii (P) - With manual changes in the database and an own gpsp server, you can login. Games untested.  
-  
-Matchmaking is being worked on at the moment and so it may not work properly with many games at the moment.  
-  
-Wikipedia contains an outdated list of WFC compatible games that can be tested: http://en.wikipedia.org/wiki/List_of_Nintendo_DS_Wi-Fi_Connection_games  
-  
-Please note that any game that require additional game-specific servers will not work or will have missing/limited functionality including but not limited to things such as leaderboards or user-created content. Those are outside of the scope of this server but contributions to include support for those games are more than welcome.
