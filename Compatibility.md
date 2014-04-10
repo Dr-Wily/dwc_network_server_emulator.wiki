@@ -1,6 +1,7 @@
 The following games have been tested with varying results.  
   
 ### **Nintendo DS**  
+Advance Wars: Days of Ruin (U) - Matchmaking works.  
 Jump Ultimate Stars (J) - Friend only games are playable. Matchmaking and voice chat untested.  
 Metroid Prime Hunters (U, J) - Friend only games are playable. Matchmaking and voice chat untested.  
 Phantasy Star Zero (U) - "Play Alone" mode and friend parties work. Matchmaking needs more testing but it sometimes works without issue.  
