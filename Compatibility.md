@@ -15,4 +15,4 @@ Phantasy Star Zero (U) - "Play Alone" mode and friend parties work. Matchmaking 
 Tetris DS (U) - Matchmaking and friend games works. Has an additional HTTP server for storing information (user stats?) but is not required.  
   
 ### **Wii**  
-Mario Kart Wii (P) - With manual changes in the database and an own gpsp server, you can login. Games untested.  
+Mario Kart Wii (P) - You can login if you host your own gpsp server. Friend adding fails, and you can't find anyone in global / continental races. 
