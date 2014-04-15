@@ -7,12 +7,12 @@ Please note that any game that require additional game-specific servers will not
 The following games have been tested with varying results.  
   
 ### **Nintendo DS**  
-Advance Wars: Days of Ruin (U) - Matchmaking works.  
-Bomberman Land Touch! 2 (U) - Matchmaking works.  
-Jump Ultimate Stars (J) - Friend only games are playable. Matchmaking and voice chat untested.  
-Metroid Prime Hunters (U, J) - Matchmaking and friend games works. Voice chat untested.  
-Phantasy Star Zero (U) - "Play Alone" mode and friend parties work. Matchmaking needs more testing but it sometimes works without issue.  
-Tetris DS (U) - Matchmaking and friend games works. Has an additional HTTP server for storing information (user stats?) but is not required.  
+Advance Wars: Days of Ruin (U) - Working.
+Bomberman Land Touch! 2 (U) - Working.
+Jump Ultimate Stars (J) - Friend only games are playable. Matchmaking and voice chat untested. (Outdated)  
+Metroid Prime Hunters (U, J) - Working. Voice chat untested.  
+Phantasy Star Zero (U) - Working.  
+Tetris DS (U) - Working. Has an additional HTTP server for storing user information but is not required.  
   
 ### **Wii**  
 Mario Kart Wii (P) - You can login and friend adding works but you don't see them online. Global or continental races work well. 
