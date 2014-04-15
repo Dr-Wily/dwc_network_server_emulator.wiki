@@ -9,8 +9,8 @@ The following games have been tested with varying results.
 Working is defined as matchmaking and friend games being playable.   
   
 ### **Nintendo DS**  
-Advance Wars: Days of Ruin (U) - Working.
-Bomberman Land Touch! 2 (U) - Working.
+Advance Wars: Days of Ruin (U) - Working.  
+Bomberman Land Touch! 2 (U) - Working.  
 Jump Ultimate Stars (J) - Working. NOTES: Voice chat untested.  
 Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested. Requires mprimeds.gamestats.gs.nintendowifi.net (TCP server running on port 29920) to work 100% properly.  
 Phantasy Star Zero (U) - Working.  
