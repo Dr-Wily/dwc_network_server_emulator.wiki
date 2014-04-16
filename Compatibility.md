@@ -17,4 +17,4 @@ Phantasy Star Zero (U) - Working.
 Tetris DS (U) - Working. NOTES: Has an additional HTTP server for storing user information but is not required.  
   
 ### **Wii**  
-Mario Kart Wii (P) - You can login and friend adding works but you can't join a room. Global or continental races work well. 
+Mario Kart Wii (P) - Working. 
