@@ -17,4 +17,4 @@ Phantasy Star Zero (U) - Working.
 Tetris DS (U) - Working. NOTES: Has an additional HTTP server for storing user information but is not required.  
   
 ### **Wii**  
-Mario Kart Wii (P) - Working. 
+Mario Kart Wii (P) - Working locally. Natneg fails.  
