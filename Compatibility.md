@@ -12,9 +12,11 @@ Working is defined as matchmaking and friend games being playable.
 Advance Wars: Days of Ruin (U) - Working.  
 Bomberman Land Touch! 2 (U) - Working.  
 Jump Ultimate Stars (J) - Working. NOTES: Voice chat untested.  
+Mario Kart DS (U) - Working.  
 Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested. Requires mprimeds.gamestats.gs.nintendowifi.net (TCP server running on port 29920) to work 100% properly.  
+Picross 3D (U) - Working.  
 Phantasy Star Zero (U) - Working.  
 Tetris DS (U) - Working. NOTES: Has an additional HTTP server for storing user information but is not required.  
   
 ### **Wii**  
-Mario Kart Wii (P) - Working locally. Natneg fails. Click here for details: http://forum.wii-homebrew.com/board42-kreativitaet/mkw-server-project-english/51698-the-special-natneg-communication/
+Mario Kart Wii (P) - Working locally. Needs testing again.
