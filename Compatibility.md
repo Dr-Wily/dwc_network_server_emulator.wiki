@@ -13,7 +13,7 @@ Advance Wars: Days of Ruin (U) - Working.
 Bomberman Land Touch! 2 (U) - Working.  
 Jump Ultimate Stars (J) - Working. NOTES: Voice chat untested.  
 Mario Kart DS (U) - Working.  
-Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested.
+Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested.  
 Picross 3D (U) - Working.  
 Phantasy Star Zero (U) - Working.  
 Star Fox COmmand (U) - Working.  
