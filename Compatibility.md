@@ -16,7 +16,7 @@ Mario Kart DS (U) - Working.
 Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested.  
 Picross 3D (U) - Working.  
 Phantasy Star Zero (U) - Working.  
-Star Fox COmmand (U) - Working.  
+Star Fox Command (U) - Working.  
 Tetris DS (U) - Working.  
   
 ### **Wii**  
