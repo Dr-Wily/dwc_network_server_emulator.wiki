@@ -13,10 +13,11 @@ Advance Wars: Days of Ruin (U) - Working.
 Bomberman Land Touch! 2 (U) - Working.  
 Jump Ultimate Stars (J) - Working. NOTES: Voice chat untested.  
 Mario Kart DS (U) - Working.  
-Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested. Requires mprimeds.gamestats.gs.nintendowifi.net (TCP server running on port 29920) to work 100% properly.  
+Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested.
 Picross 3D (U) - Working.  
 Phantasy Star Zero (U) - Working.  
-Tetris DS (U) - Working. NOTES: Has an additional HTTP server for storing user information but is not required.  
+Star Fox COmmand (U) - Working.  
+Tetris DS (U) - Working.  
   
 ### **Wii**  
 Mario Kart Wii (P) - Working locally. Needs testing again.
