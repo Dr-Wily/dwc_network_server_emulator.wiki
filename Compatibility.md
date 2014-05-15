@@ -18,7 +18,7 @@ Picross 3D (U) - Working.
 Phantasy Star Zero (U) - Working.  
 Star Fox Command (U) - Working.  
 Tetris DS (U) - Working.  
-Tony Hawk's American Wasteland (U) - Not working.  
+Tony Hawk's American Sk8land (U) - Not working.  
   
 ### **Wii**  
 Mario Kart Wii (P) - Working locally. Needs testing again.
