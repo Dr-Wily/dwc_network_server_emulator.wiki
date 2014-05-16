@@ -9,17 +9,22 @@ The following games have been tested with varying results.
 Working is defined as matchmaking and friend games being playable.   
   
 ### **Nintendo DS**  
-Advance Wars: Days of Ruin (U) - Working.  
-Bomberman Land Touch! 2 (U) - Working.  
-Jump Ultimate Stars (J) - Working. NOTES: Voice chat untested.  
-Mario Kart DS (U) - Working.  
-Metroid Prime Hunters (U, J) - Matches working. NOTES: Voice chat untested.  
-Picross 3D (U) - Working.  
-Phantasy Star Zero (U) - Working.  
-Star Fox Command (U) - Working.  
-Tetris DS (U) - Working.  
-Tony Hawk's American Sk8land (U) - Not working.  
+
+| Game | Status | Notes|
+| ------- | :----: | ----- |
+| Advance Wars: Days of Ruin (U) | Working | |
+| Bomberman Land Touch! 2 (U) | Working | |
+| Jump Ultimate Stars (J) | Working | Voice chat untested |
+| Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
+| Metroid Prime Hunters (U, J) | Working | Voice chat untested |
+| Picross 3D (U) | Working | |
+| Phantasy Star Zero (U) | Working | |
+| Star Fox Command (U) | Working | |
+| Tetris DS (U) | Working | |
+| Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
   
 ### **Wii**  
-Mario Kart Wii (P) - Working locally. Needs testing again.  
-Super Smash Bros: Brawl (U) - Working locally. Needs testing for remote players.
+| Game | Status | Notes|
+| ------- | :----: | ----- |
+| Mario Kart Wii (P) | Working locally | Needs testing for remote players |
+| Super Smash Bros: Brawl (U) | Working locally | Needs testing for remote players |
