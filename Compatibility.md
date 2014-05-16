@@ -22,3 +22,4 @@ Tony Hawk's American Sk8land (U) - Not working.
   
 ### **Wii**  
 Mario Kart Wii (P) - Working locally. Needs testing again.
+Super Smash Bros: Brawl (U) - Working locally. Needs testing for remote players.
