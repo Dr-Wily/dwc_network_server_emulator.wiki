@@ -1,7 +1,5 @@
 Download content for the following games is available on the public test server:  
   
-Total games: 182  
-  
 | Game ID | Name |
 | ------- | ---- |
 | A3FJ | Sangokushi DS 2 (Japan) |
@@ -34,6 +32,7 @@ Total games: 182
 | APAS | Pokemon - Edicion Perla (Spain) |
 | ARTJ | Shin Lucky Star Moe Drill - Tabidachi (Japan) |
 | AWGJ | Jet Impulse (Japan) |
+| AXBJ | Daigassou! Band-Brothers DX (Japan) |
 | AXPE | Picross DS (USA) (En,Fr,Es) |
 | AXPJ | Picross DS (Japan) |
 | AXPK | Picross DS (Korea) |
