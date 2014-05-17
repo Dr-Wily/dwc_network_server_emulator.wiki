@@ -21,4 +21,15 @@ Be sure to delete your WFC profile or save file before connecting to the server 
   
   
 ### Wii Configuration  
-_TODO_
+**NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future.
+
+1) Go to your Internet settings and choose the connection you're using.  
+2) Set "Auto-obtain DNS" to "No"  
+3) Insert **75.127.5.215** into Primary DNS and Secondary DNS  
+4) Save Settings  
+5) Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD or USB drive. Just extract it to the top folder on the device  
+6) Start Brainslug in the Homebrew Channel and insert the game you want to play
+
+If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (Thanks to FIX94 on GBAtemp for making this code) [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
+
+If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)
