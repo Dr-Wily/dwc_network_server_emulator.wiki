@@ -28,7 +28,7 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 3) Insert **75.127.5.215** into Primary DNS and Secondary DNS  
 4) Save Settings. It will say the connection failed  
 5) To enable the connection, install the [offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) homebrew app to your SD or USB drive and run it through the Homebrew Channel. Just extract it to the top folder on the SD or USB drive  
-6) Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD or USB drive. Just extract it to the top folder on the SD or USB drive  
+6) Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the top folder of the SD card. (It doesn't seem to work from a USB drive.)
 7) Start Brainslug in the Homebrew Channel and insert the game you want to play
 
 If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (Thanks to FIX94 on GBAtemp for making this code) [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
