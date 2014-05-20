@@ -13,6 +13,8 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 ![](http://i.imgur.com/wQSKR0U.png)
 
 ### Patch NDS ROM  
+**NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/).
+
 1) Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
 2) Drag and drop ROM file onto SslPatcher.exe  
 3) Use ROM file that now has [NOSSL] at the end of its filename  
