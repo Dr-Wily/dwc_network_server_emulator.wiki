@@ -27,5 +27,6 @@ Working is defined as matchmaking and friend games being playable.
 ### **Wii**  
 | Game | Status | Notes|
 | ------- | :----: | ----- |
+| Endless Ocean (U) | Working | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
 | Mario Kart Wii (P) | Working locally | Needs testing for remote players |
 | Super Smash Bros: Brawl (U) | Working locally | Needs testing for remote players |
