@@ -11,7 +11,7 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. (See picture 3.)  
 7. Save your settings and exit the menu.
 
-![](http://i.imgur.com/UkXnSeF.png)![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
+![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
 
 ### NDS NoSSL ROM patcher  
 **NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/).
