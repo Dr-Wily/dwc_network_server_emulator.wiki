@@ -5,10 +5,10 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 ### Nintendo DS/DSi/3DS/2DS Configuration  
 1. Make sure that your ROM has been patched with the NoSSL patcher (see below) or you are using the right Action Replay DS code (coming soon).  
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
-3. Choose "Options". (See picture 1.)  
-4. Choose "Erase Nintendo WFC Configuration". (See picture 2.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.  
+3. Choose "Options".  
+4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.  
 5. Set up a new wireless access point connection.  
-6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. (See picture 3.)  
+6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. (See picture 2.)  
 7. Save your settings and exit the menu.
 
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
