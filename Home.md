@@ -1,4 +1,4 @@
-Public test server available at **75.127.5.215**.  
+Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
 Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, only flashcards and emulators can be used at this time. For Wii, your console must be able to run homebrew.  
 
