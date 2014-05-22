@@ -1,6 +1,9 @@
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
-Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, only flashcards and emulators can be used at this time. For Wii, your console must be able to run homebrew.  
+Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, only flashcards and emulators can be used at this time. For Wii, your console must be able to run homebrew.
+
+### Troubleshooting
+If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
 ### Nintendo DS/DSi/3DS/2DS Configuration  
 1. Make sure that your ROM has been patched with the NoSSL patcher (see below) or you are using the right Action Replay DS code (coming soon).  
@@ -8,7 +11,7 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 3. Choose "Options".  
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.  
 5. Set up a new wireless access point connection.  
-6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. (See picture 2.)  
+6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
 7. Save your settings and exit the menu.
 
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
