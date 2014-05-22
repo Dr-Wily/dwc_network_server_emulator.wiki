@@ -1,5 +1,6 @@
 ### Error Codes  
-_TODO: Add list of known error codes_  
+_TODO: Add list of known error codes_
+* **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.
 
 ### Port Forwarding
 The following ports are required for the server to connect to the servers:  
