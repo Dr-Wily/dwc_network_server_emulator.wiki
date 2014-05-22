@@ -1,6 +1,6 @@
 ### Error Codes  
-_TODO: Add list of known error codes_
-* **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.
+* **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
+* **86420**: A direct connection was attempted with another player but the connection failed. Possible reasons could be firewall, ports or latency.  
 
 ### Port Forwarding
 The following ports are required for the server to connect to the servers:  
