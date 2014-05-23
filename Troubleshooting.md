@@ -1,7 +1,7 @@
 ### Error Codes  
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
-* **52200**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
+* **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
 * **60000**: Error relating to your user profile. Most likely, you're trying to connect to the custom server using save data that still has your Friend Code from the official server stored in it. On the DS, you should be able to fix this by deleting your NWFC Configuration as described [[here|Home]], on the Wii you either have to delete your save file for the game you're trying to connect with or manually remove friend code information by editing your save file. This may improve in the future.
 * **86420**: A direct connection was attempted with another player but the connection failed. Possible reasons could be firewall, ports or latency.  
 
