@@ -1,12 +1,12 @@
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
-Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, only flashcards and emulators can be used at this time. For Wii, your console must be able to run homebrew.
+Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, only Action Replay DS, flashcards and emulators can be used at this time. For Wii, your console must be able to run homebrew.
 
 ### Troubleshooting
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
 ### Nintendo DS/DSi/3DS/2DS Configuration  
-1. Make sure that your ROM has been patched with the NoSSL patcher (see below) or you are using the right Action Replay DS code (coming soon).  
+1. Make sure that your ROM has been patched with the NoSSL patcher (see below) or you are using the right Action Replay DS code (see below).  
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
 3. Choose "Options".  
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.  
@@ -17,16 +17,19 @@ If you have any issues connecting to the server and get an error code, take a lo
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
 
 ### NDS NoSSL ROM patcher  
-**NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/).
+**NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/). You can also try Action Replay DS codes.
 
-1) Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
-2) Drag and drop the ROM file onto SslPatcher.exe.  
-3) Use ROM file that now has [NOSSL] at the end of its filename.  
+1. Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
+2. Drag and drop the ROM file onto SslPatcher.exe.  
+3. Use ROM file that now has [NOSSL] at the end of its filename.  
 
 ### Action Replay DS
-Action Replay DS codes for bypassing SSL are in the works. This will allow retail cards to connect to the new server. You will need an Action Replay DS(i) or flash card to use these.
+Action Replay DS codes for bypassing SSL are in the works. These allow retail cards to connect to the new server. You will need an Action Replay DS(i) or flash card to use these. For now, you will also need the ROM of the game you want to use. Not all games are compatible at this point.
 
-
+1. Download Prof. 9's WfcReplay v0.3 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases/download/v0.3/WfcReplay.v0.3.zip
+2. Extract the program and your ROM to the same folder.
+3. Drag and drop the ROM file onto WfcReplay.exe.
+4. Use the code from the text file that was created.
 
 ### Nintendo Wii Configuration  
 **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future.
