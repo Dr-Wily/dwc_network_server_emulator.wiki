@@ -16,10 +16,13 @@ Working is defined as matchmaking and friend games being playable.
 | Bomberman Land Touch! 2 (U) | Working | |
 | Gauntlet (U, E) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
+| The Legend of Zelda: Phantom Hourglass (U, E) | Working | |
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
 | Metroid Prime Hunters (U, J) | Working | Voice chat untested |
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
+| Planet Puzzle League/Puzzle League DS (U, E) | Working | |
+| Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
 | Star Fox Command (U) | Working | |
 | Tetris DS (U) | Working | |
 | Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
@@ -27,6 +30,7 @@ Working is defined as matchmaking and friend games being playable.
 ### **Wii**  
 | Game | Status | Notes|
 | ------- | :----: | ----- |
+| Battalion Wars 2 (U) | Working | | 
 | Endless Ocean (U) | Working | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
-| Mario Kart Wii (P) | Working locally | Needs testing for remote players |
+| Mario Kart Wii (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working locally | Needs testing for remote players |
