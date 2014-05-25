@@ -23,6 +23,7 @@ Working is defined as matchmaking and friend games being playable.
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
+| Ragnarok DS (U) | Working | |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
 | Star Fox Command (U) | Working | |
 | Tetris DS (U) | Working | |
