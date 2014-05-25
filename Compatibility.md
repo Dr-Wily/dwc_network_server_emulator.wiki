@@ -14,6 +14,7 @@ Working is defined as matchmaking and friend games being playable.
 | ------- | :----: | ----- |
 | Advance Wars: Days of Ruin (U) | Working | |
 | Bomberman Land Touch! 2 (U) | Working | |
+| Elebits: The Adventures of Kai and Zero (U) | Working | | 
 | Gauntlet (U, E) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
 | The Legend of Zelda: Phantom Hourglass (U, E) | Working | |
