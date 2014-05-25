@@ -26,7 +26,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 ### Action Replay DS
 Action Replay DS codes for bypassing SSL are in the works. These allow retail cards to connect to the new server. You will need an Action Replay DS(i) or flash card to use these. For now, you will also need the ROM of the game you want to use. Not all games are compatible at this point.
 
-1. Download Prof. 9's WfcReplay v0.4 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases
+1. Download Prof. 9's WfcReplay v0.4.1 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases
 2. Extract the program and your ROM to the same folder.
 3. Drag and drop the ROM file onto WfcReplay.exe.
 4. Use the code from the text file that was created.
