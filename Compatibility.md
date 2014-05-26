@@ -25,7 +25,7 @@ Working is defined as matchmaking and friend games being playable.
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
 | Ragnarok DS (U) | Working | |
-| Rune Factory 3 (J) | Not working | |
+| Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. Nobody dumped the packets of this server? |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
 | Star Fox Command (U) | Working | |
 | Tetris DS (U) | Working | |
