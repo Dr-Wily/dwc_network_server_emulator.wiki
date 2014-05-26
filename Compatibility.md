@@ -14,8 +14,6 @@ Working is defined as matchmaking and friend games being playable.
 | ------- | :----: | ----- |
 | Advance Wars: Days of Ruin (U) | Working | |
 | Bomberman Land Touch! 2 (U) | Working | |
-//| Dragon Quest IX (U, E, J) | Working | NoSSL required. EUR's DQVC doesn't update your item list. |
-//OMG it's a DLC service but not communication service.
 | Elebits: The Adventures of Kai and Zero (U) | Working | | 
 | Gauntlet (U, E) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
