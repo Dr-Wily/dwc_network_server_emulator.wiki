@@ -14,7 +14,8 @@ Working is defined as matchmaking and friend games being playable.
 | ------- | :----: | ----- |
 | Advance Wars: Days of Ruin (U) | Working | |
 | Bomberman Land Touch! 2 (U) | Working | |
-| Dragon Quest IX (U, E, J) | Working | NoSSL required. EUR's DQVC doesn't update your item list. |
+//| Dragon Quest IX (U, E, J) | Working | NoSSL required. EUR's DQVC doesn't update your item list. |
+//OMG it's a DLC service but not communication service.
 | Elebits: The Adventures of Kai and Zero (U) | Working | | 
 | Gauntlet (U, E) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
@@ -25,7 +26,7 @@ Working is defined as matchmaking and friend games being playable.
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
 | Ragnarok DS (U) | Working | |
-| Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. Nobody dumped the packets of this server? |
+| Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
 | Star Fox Command (U) | Working | |
 | Tetris DS (U) | Working | |
