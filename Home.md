@@ -31,7 +31,7 @@ Action Replay DS(i) codes are the most reliable method to bypass server verifica
 3. Use ROM file that now has [NOSSL] at the end of its filename.  
 
 ### Nintendo Wii Configuration  
-**NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also have your profileid (or pid) from your existing save file uploaded to the custom server if you wish to use an existing save file.  For some games, this information can be extracted using [pidtool](http://forum.wii-homebrew.com/board42-kreativitaet/mkw-server-project-english/51831-wiipid-extractor/#post592245).  Otherwise, you must also delete any previous saves you have in a game.  Ways around this might be possible in the future.
+**NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
 1) Go to your Internet settings and choose the connection you're using.  
 2) Set "Auto-obtain DNS" to "No".  
