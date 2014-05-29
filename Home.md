@@ -1,5 +1,7 @@
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
+公众测试服务器可用地址为： **75.127.5.215**。此服务器的一些功能正在开发中，因此可能有时候会关机或者重新启动。
+
 Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii, your console must be able to run homebrew.
 
 ### Troubleshooting
