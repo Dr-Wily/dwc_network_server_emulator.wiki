@@ -35,6 +35,6 @@ Working is defined as matchmaking and friend games being playable.
 | Game游戏 | Status状态 | Notes注意|
 | ------- | :----: | ----- |
 | Battalion Wars 2 (U) | Working正常 | | 
-| Endless Ocean (U) | Working正常 | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
-| Mario Kart Wii (E) | Working | |
-| Super Smash Bros: Brawl (U) | Working locally | Needs testing for remote players |
+| Endless Ocean (U) | Working正常 | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time)服务器在5分钟后崩溃了，也许无关（GTA同时发包过大造成的） |
+| Mario Kart Wii (E) | Working正常 | |
+| Super Smash Bros: Brawl (U) | Working locally本地正常 | Needs testing for remote players。需要和远程玩家测试 |
