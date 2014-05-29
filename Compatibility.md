@@ -32,9 +32,9 @@ Working is defined as matchmaking and friend games being playable.
 | Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
   
 ### **Wii**  
-| Game | Status | Notes|
+| Game游戏 | Status状态 | Notes注意|
 | ------- | :----: | ----- |
-| Battalion Wars 2 (U) | Working | | 
-| Endless Ocean (U) | Working | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
+| Battalion Wars 2 (U) | Working正常 | | 
+| Endless Ocean (U) | Working正常 | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
 | Mario Kart Wii (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working locally | Needs testing for remote players |
