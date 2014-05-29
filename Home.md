@@ -50,6 +50,7 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 2. Drag and drop the ROM file onto SslPatcher.exe.  
 拖拽Rom文件到SslPatcher.exe上面。
 3. Use ROM file that now has [NOSSL] at the end of its filename.
+
 现在就可以使用结尾带NOSSL字样的文件名的文件了。  
 
 ### Nintendo Wii Configuration (任天堂Wii设置）
