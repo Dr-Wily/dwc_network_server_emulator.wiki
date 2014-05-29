@@ -78,7 +78,10 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 7) Start Brainslug in the Homebrew Channel and insert the game you want to play.  
 通过homebrew channel 运行 Brainslug并插入运行游戏。
 
-### Ocarina Code
+### Ocarina Code 金手指
 If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
 
+如果你使用USB loader，只需要替换Brainsug的程序使用金手指代码来。（感谢Fix94在Gbatemp上制作的代码）：[Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt)[Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
 If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)
+
+如果你的游戏不能正常工作，你可以加入到IRC聊天室中。[#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)
