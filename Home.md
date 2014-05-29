@@ -25,6 +25,7 @@ Action Replay DS(i) codes are the most reliable method to bypass server verifica
 3. Use the code from the text file that was created in the same folder as the ROM.
 
 #### ROM patcher
+If you can't or don't want to use Action Replay cheats, you can patch your game directly.
 
 1. Download the most recent version of WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
 2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
