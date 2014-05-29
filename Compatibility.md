@@ -1,4 +1,4 @@
-**Other languages:** [中文](https://github.com/polaris-/dwc_network_server_emulator/wiki/Compatibility-(%E4%B8%AD%E6%96%87))  
+**Other languages:** [[中文|Compatibility (中文)]]
   
 Matchmaking is being worked on at the moment and so it may not work properly with many games at the moment. 
   
