@@ -55,13 +55,22 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 ### Nintendo Wii Configuration (任天堂Wii设置）
 **NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
+**注意:** **注意:**为了能够使用自备服务器你的Wii必须经过破解才行能运行自制程序。你也必须删除之前的游戏存档。将来可能不需要此步骤了，所以请你在删除之前尽可能做好备份存档。
+
 1) Go to your Internet settings and choose the connection you're using.  
+进入网络设置选择你使用的网络连接。
 2) Set "Auto-obtain DNS" to "No".  
+设置自动获取DNS（"Auto-obtain DNS"）为NO
 3) Insert **75.127.5.215** into Primary DNS and Secondary DNS.  
-4) Save Settings. A connection test will be performed and will fail.  
+插入**75.127.5.215**为主DNS和从DNS
+4) Save Settings. A connection test will be performed and will fail. 
+保存设置，连接测试会立刻执行并提示失败。
 5) To enable the connection, install the [offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) homebrew app to your SD or USB drive and run it through the Homebrew Channel. Just extract it to the root folder on the SD or USB drive.  
+为了开启网络连接，需要安装此工具[offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) 到你的sd卡或者usb设备并且通过Homebrew Channel 运行。只需要把解压的文件放到你的sd卡或者usb设备根目录上就行。
 6) Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
+安装到你的sd工具[brainslug](http://save-nintendo-wifi.com/brainslug.zip)到你的sd卡。只需要解压缩到你的sd卡上。（此工具在usb设备上似乎工作）
 7) Start Brainslug in the Homebrew Channel and insert the game you want to play.  
+通过homebrew channel 运行 Brainslug并插入运行游戏。
 
 ### Ocarina Code
 If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
