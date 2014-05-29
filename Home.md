@@ -17,19 +17,18 @@ If you have any issues connecting to the server and get an error code, take a lo
 7. Save your settings and exit the menu.  
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
 
-### Action Replay DS(i)  
+#### Action Replay DS(i)  
 Action Replay DS(i) codes are the most reliable method to bypass server verification. These will also allow retail cards to connect to the new server. You will need an Action Replay DS(i), flashcard or emulator to use these. For now, you will also need the ROM of the game you want to use. Almost every game, if not all, should be compatible at this point.  
 
 1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
 2. Drag and drop the ROM file onto WfcReplay.exe.
 3. Use the code from the text file that was created in the same folder as the ROM.
 
-### NDS NoSSL ROM patcher
-**NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/). You can also use Action Replay DS(i) codes (see above).  
+#### ROM patcher
 
-1. Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
-2. Drag and drop the ROM file onto SslPatcher.exe.  
-3. Use ROM file that now has [NOSSL] at the end of its filename.
+1. Download the most recent version of WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
+2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
+3. Use ROM file that now has (AltWfc) at the end of its filename.
 
 ### Nintendo Wii Configuration  
 **NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
@@ -42,7 +41,7 @@ Action Replay DS(i) codes are the most reliable method to bypass server verifica
 6. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
 7. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
 
-### Ocarina Code
+#### Ocarina Code
 If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
 
 If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)  
