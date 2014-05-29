@@ -27,15 +27,22 @@ If you have any issues connecting to the server and get an error code, take a lo
 保存设置并退出菜单。
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
 
-### Action Replay DS(i)
+### Action Replay DS(i)金手指工具
 Action Replay DS(i) codes are the most reliable method to bypass server verification. These will also allow retail cards to connect to the new server. You will need an Action Replay DS(i), flashcard or emulator to use these. For now, you will also need the ROM of the game you want to use. Almost every game, if not all, should be compatible at this point.
 
-1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases
-2. Drag and drop the ROM file onto WfcReplay.exe.
-3. Use the code from the text file that was created in the same folder as the ROM.
+Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。你可以使用正版卡连接到新的服务器。所以你需要AR DSi、闪存卡或者模拟器来使用个人服务器。现在你也可以找到你想要玩的游戏Rom，当然不是每个游戏都是兼容的。
 
-### NDS NoSSL ROM patcher  
+1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases
+下载 Prof. 9编写的 WfcReplay v0.5工具，需要。net 4.0：网址见上面。
+2. Drag and drop the ROM file onto WfcReplay.exe.
+拖拽Rom文件到到WfcReplay.exe之上。
+3. Use the code from the text file that was created in the same folder as the ROM.
+在同一个rom的文件夹建立文本文件的代码。
+
+### NDS NoSSL ROM patcher  免SSl工具
 **NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/). You can also use Action Replay DS(i) codes (see above).
+
+**注意:** 有些游戏（马里奥赛车DS其中一个）还不支持此方法。对这样的游戏需要手动操作补丁。详情见[here](http://save-nintendo-wifi.com/)。你也可以使用AR dsi码，见上面。
 
 1. Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
 2. Drag and drop the ROM file onto SslPatcher.exe.  
