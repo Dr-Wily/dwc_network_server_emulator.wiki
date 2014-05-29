@@ -1,4 +1,4 @@
-**Other languages:** [中文](https://github.com/polaris-/dwc_network_server_emulator/wiki/Home-(%E4%B8%AD%E6%96%87))  
+**Other languages:**  [[中文|Home (中文)]]
   
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
