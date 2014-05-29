@@ -12,14 +12,19 @@ If you have any issues connecting to the server and get an error code, take a lo
 如果您得到错误并无法连接到服务器上，同时你会得到一个错误代码，则需要看一下[[Troubleshooting]]页面，看看他们是什么意思。
 
 ### Nintendo DS/DSi/3DS/2DS Configuration  （任天堂DS系列和xDS的设置)
-1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the NoSSL patcher (see below), in case the AR code does not work.  
+1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with 确保你使用的正确的Action Replay DS(i)码（见下面）或者你已经对你的Rom已经用NoSSL打过补丁（见下面），在此情况下AR码是不工作的。
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
+进入任天堂Wi-Fi连接设置。不使用系统设置而是开始一个能够在线的游戏。
 3. Choose "Options".  
-4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.  
+进入选项
+4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game. 
+选择"Erase Nintendo WFC Configuration"（清除任天堂WFC设置）。（见图一）。跟随操作制作一个新的FC码在新的服务器上为所有的游戏。这个操作是针对每台主机的而不是每个游戏有效。
 5. Set up a new wireless access point connection.  
+建立一个新的无线接入点连接。
 6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
+设置"Auto-obtain DNS"为”no”同时插入**75.127.5.215**作为主DSN（Primary DNS ）和从DNS（Secondary DNS）。留下"Auto-obtain IP" 自动获取IP为“Yes”见图2.
 7. Save your settings and exit the menu.
-
+保存设置并退出菜单。
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
 
 ### Action Replay DS(i)
