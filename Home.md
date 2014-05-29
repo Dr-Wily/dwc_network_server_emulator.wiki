@@ -36,7 +36,7 @@ Action Replay DS(i) codes are the most reliable method to bypass server verifica
 2. Drag and drop the ROM file onto SslPatcher.exe.  
 3. Use ROM file that now has [NOSSL] at the end of its filename.  
 
-### Nintendo Wii Configuration  
+### Nintendo Wii Configuration (任天堂Wii设置）
 **NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
 1) Go to your Internet settings and choose the connection you're using.  
