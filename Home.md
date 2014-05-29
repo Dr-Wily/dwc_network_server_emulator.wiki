@@ -46,8 +46,11 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 **注意:** 有些游戏（马里奥赛车DS其中一个）还不支持此方法。对这样的游戏需要手动操作补丁。详情见[here](http://save-nintendo-wifi.com/)。你也可以使用AR dsi码，见上面。
 
 1. Download pleonex's SslPatcher v1.4: http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
+下载:pleonex编写的SslPatcher v1.4：网址见上面
 2. Drag and drop the ROM file onto SslPatcher.exe.  
-3. Use ROM file that now has [NOSSL] at the end of its filename.  
+拖拽Rom文件到SslPatcher.exe上面。
+3. Use ROM file that now has [NOSSL] at the end of its filename.
+现在就可以使用结尾带NOSSL字样的文件名的文件了。  
 
 ### Nintendo Wii Configuration (任天堂Wii设置）
 **NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
