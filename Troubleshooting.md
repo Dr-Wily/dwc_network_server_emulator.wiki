@@ -1,4 +1,4 @@
-### Error Codes  
+### Error Codes  错误代码
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
 * **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
