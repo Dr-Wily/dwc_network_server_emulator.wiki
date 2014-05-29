@@ -4,6 +4,8 @@ Public test server available at **75.127.5.215**. This server is being actively 
 
 Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii, your console must be able to run homebrew.
 
+请务必删除您的WFC配置文件或连接到服务器之前保存的文件，否则当您连接会显示一个错误。对于DS掌机来说，金手指DS（I），烧录卡或模拟器是必需的。对于Wii来说，您的主机必须能够运行自制软件。
+
 ### Troubleshooting
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
