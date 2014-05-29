@@ -25,7 +25,7 @@ Working is defined as matchmaking and friend games being playable.
 | Phantasy Star Zero (U) | 正常 | |
 | Planet Puzzle League/Puzzle League DS (U, E) | 正常 | |
 | Ragnarok DS (U) | 正常 | |
-| Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
+| Rune Factory 3 (J) | 不正常 | 即便WFC设置正确，连接时仍一直显示60000错误。这个游戏（符文工房3）的Wi-Fi内容是一个积分排名，需要玩家上传积分数据到服务器。但似乎现在咱们的私人服务器还不支持这个游戏。|
 | Sonic & Sega All-Stars Racing (U) | 本地正常 | 需要和远程玩家测试 |
 | Star Fox Command (U) | 正常 | |
 | Tetris DS (U) | 正常 | |
