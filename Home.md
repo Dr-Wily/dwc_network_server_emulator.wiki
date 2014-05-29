@@ -35,9 +35,11 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases
 
 下载 Prof. 9编写的 WfcReplay v0.5工具，需要。net 4.0：网址见上面。
+
 2. Drag and drop the ROM file onto WfcReplay.exe.
 
 拖拽Rom文件到到WfcReplay.exe之上。
+
 3. Use the code from the text file that was created in the same folder as the ROM.
 
 在同一个rom的文件夹建立文本文件的代码。
