@@ -36,9 +36,9 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 1. Drag and drop the ROM file onto WfcReplay.exe.
 1. Use the code from the text file that was created in the same folder as the ROM.
 
-1. 下载 Prof. 9编写的 WfcReplay v0.5工具，需要。net 4.0：网址见上面。
-1. 拖拽Rom文件到到WfcReplay.exe之上。
-1. 在同一个rom的文件夹建立文本文件的代码。
+下载 Prof. 9编写的 WfcReplay v0.5工具，需要。net 4.0：网址见上面。
+拖拽Rom文件到到WfcReplay.exe之上。
+在同一个rom的文件夹建立文本文件的代码。
 
 ### NDS NoSSL ROM patcher  免SSl工具
 **NOTE:** Some games (Mario Kart DS being one of them) do not work with this method yet. For those games you will need manual patches. Some can be found [here](http://save-nintendo-wifi.com/). You can also use Action Replay DS(i) codes (see above).
