@@ -6,8 +6,10 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 
 请务必删除您的WFC配置文件或连接到服务器之前保存的文件，否则当您连接会显示一个错误。对于DS掌机来说，金手指DS（I），烧录卡或模拟器是必需的。对于Wii来说，您的主机必须能够运行自制软件。
 
-### Troubleshooting
+### Troubleshooting （故障排除）
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
+
+如果您得到错误并无法连接到服务器上，同时你会得到一个错误代码，则需要看一下[[故障排除]页面，看看他们是什么意思。
 
 ### Nintendo DS/DSi/3DS/2DS Configuration  
 1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the NoSSL patcher (see below), in case the AR code does not work.  
