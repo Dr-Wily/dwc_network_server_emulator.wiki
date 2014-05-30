@@ -25,10 +25,10 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 ### 免SSl工具  
 **注意:** 有些游戏（马里奥赛车DS其中一个）还不支持此方法。对这样的游戏需要手动操作补丁。详情见[here](http://save-nintendo-wifi.com/)。你也可以使用AR dsi码，见上面。  
   
-1. http://www.mediafire.com/download/s5ucc79m6xzrtis/SslPatcher_v1.4.zip  
-下载:pleonex编写的SslPatcher v1.4：网址见上面  
-2. 拖拽Rom文件到SslPatcher.exe上面。  
-3. 现在就可以使用结尾带NOSSL字样的文件名的文件了。  
+1. https://github.com/AdmiralCurtiss/WfcPatcher/releases  
+下载:AdmiralCurtiss编写的WfcPatcher：网址见上面  
+2. 拖拽Rom文件到WfcPatcher.exe上面。  
+3. 现在就可以使用结尾带AltWfc字样的文件名的文件了。  
   
 ### N任天堂Wii设置
 **注意:** **注意:**为了能够使用自备服务器你的Wii必须经过破解才行能运行自制程序。你也必须删除之前的游戏存档。将来可能不需要此步骤了，所以请你在删除之前尽可能做好备份存档。  
