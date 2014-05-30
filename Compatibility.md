@@ -24,10 +24,12 @@ Working is defined as matchmaking and friend games being playable.
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
 | The Legend of Zelda: Phantom Hourglass (U, E) | Working | |
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
+| Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.
 | Metroid Prime Hunters (U, J) | Working | Voice chat untested |
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
+| Puyo Puyo!! 20th Anniversary (J) | Not Working | |
 | Ragnarok DS (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
