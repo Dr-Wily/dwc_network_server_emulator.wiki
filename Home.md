@@ -8,7 +8,7 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
 ### Nintendo DS/DSi/3DS/2DS Configuration
-1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the NoSSL patcher (see below), in case the AR code does not work.  
+1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the WfcPatcher (see below).  
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
 3. Choose "Options".  
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game. 
