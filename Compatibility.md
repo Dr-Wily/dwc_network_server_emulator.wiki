@@ -29,7 +29,7 @@ Working is defined as matchmaking and friend games being playable.
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
-| Puyo Puyo!! 20th Anniversary (J) | Not Working | |
+| Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Ragnarok DS (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
@@ -41,6 +41,6 @@ Working is defined as matchmaking and friend games being playable.
 | Game | Status | Notes |
 | ------- | :----: | ----- |
 | Battalion Wars 2 (U) | Working | | 
-| Endless Ocean (U) | Working | Server crashed after 5 minutes, probably unrelated (GTA Chinatown Wars sent too many packets at the same time) |
+| Endless Ocean (U) | Working | Needs to be tested again |
 | Mario Kart Wii (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
