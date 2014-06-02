@@ -2,7 +2,7 @@
   
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
-Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii, your console must be able to run homebrew.
+Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii/Wii U, your console must be able to run homebrew.
 
 ### Troubleshooting
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
@@ -31,14 +31,14 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
 3. Use ROM file that now has (AltWfc) at the end of its filename.
 
-### Nintendo Wii Configuration  
+### Nintendo Wii/Wii U Configuration  
 **NOTE:** **NOTE:** You must have a homebrew-capable Wii to use the custom server. You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
-1. Go to your Internet settings and choose the connection you're using.  
+1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
 2. Set "Auto-obtain DNS" to "No".  
 3. Insert **75.127.5.215** into Primary DNS and Secondary DNS.  
-4. Save Settings. A connection test will be performed and will fail.  
-5. To enable the connection, install the [offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) homebrew app to your SD or USB drive and run it through the Homebrew Channel. Just extract it to the root folder on the SD or USB drive.  
+4. Save Settings. On the Wii, a connection test will be performed and will fail. On the Wii U, you can choose "End" to skip the connection test.  
+5. If you are using a Wii, you need to force-enable the connection settings. Wii U users can skip this step. To enable the connection, install the [offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) homebrew app to your SD or USB drive and run it through the Homebrew Channel. Just extract it to the root folder on the SD or USB drive.  
 6. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
 7. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
 
