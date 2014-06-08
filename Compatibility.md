@@ -44,3 +44,4 @@ Working is defined as matchmaking and friend games being playable.
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Mario Kart Wii (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
+| Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
