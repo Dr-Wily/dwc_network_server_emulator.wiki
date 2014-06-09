@@ -43,5 +43,8 @@ Working is defined as matchmaking and friend games being playable.
 | Battalion Wars 2 (U) | Working | | 
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Mario Kart Wii (E) | Working | |
+| Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
+| Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
 | Super Smash Bros: Brawl (U) | Working | |
 | Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
+| Worms: Battle Islands (U) | Not Working | Fails to connect with 98020. |
