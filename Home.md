@@ -37,10 +37,9 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
 2. Set "Auto-obtain DNS" to "No".  
 3. Insert **75.127.5.215** into Primary DNS and Secondary DNS.  
-4. Save Settings. On the Wii, a connection test will be performed and will fail. On the Wii U, you can choose "End" to skip the connection test.  
-5. If you are using a Wii, you need to force-enable the connection settings. Wii U users can skip this step. To enable the connection, install the [offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) homebrew app to your SD or USB drive and run it through the Homebrew Channel. Just extract it to the root folder on the SD or USB drive.  
-6. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
-7. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
+4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.  
+5. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
+6. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
 
 #### Ocarina Code
 If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
