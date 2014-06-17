@@ -23,7 +23,7 @@
 3. Используйте код из текстового файла, который появился в папке с ROM.
 
 #### ROM patcher
-еслии вы не можете или не хотите использовать читы Action Replay, вы можете напрямую пропатчить игру.
+Если вы не можете или не хотите использовать читы Action Replay, вы можете напрямую пропатчить игру.
 
 1. Download the most recent version of WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
 2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
