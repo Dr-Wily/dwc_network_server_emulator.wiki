@@ -25,9 +25,9 @@
 #### ROM patcher
 Если вы не можете или не хотите использовать читы Action Replay, вы можете напрямую пропатчить игру.
 
-1. Download the most recent version of WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
-2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
-3. Use ROM file that now has (AltWfc) at the end of its filename.
+1. Скаачйте самую последнюю версию WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
+2. перетащите ваши ROM(ы) на WfcPatcher.exe.  
+3. Используйте омы, в которых есть (AltWfc) в конце названия файла.
 
 ### Настройка Nintendo Wii/Wii U  
 **ЗАМЕТКА:** Для использования пользовательского сервера у вас должна быть homebrew-совместимая Wii/Wii U ; Другими словами, должен быть установлен Homebrew Channel (заметьте, что это лищает вас гарантии, елси вы только взяли приставку). Так же вы должны удалить все ваши предыдущие соранки в игре.Возможно в будущем можно будет обойтись и без этого, поэтому пожалуйтса, сделайте полный бекап ваших сейвов.
