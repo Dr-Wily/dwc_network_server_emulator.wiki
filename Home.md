@@ -1,4 +1,4 @@
-**Other languages:**  [[中文|Home (中文)]]
+**Other languages:**  [[中文|Home (中文)],[Русский|Home (Русский)]
   
 Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
 
