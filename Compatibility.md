@@ -34,6 +34,7 @@ Working is defined as matchmaking and friend games being playable.
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
 | Sonic & Sega All-Stars Racing (U) | Working locally | Needs testing for remote players |
 | Star Fox Command (U) | Working | |
+| Steal Princess (U) | Working | |
 | Tetris DS (U) | Working | |
 | Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
   
