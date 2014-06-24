@@ -18,7 +18,8 @@ Working is defined as matchmaking and friend games being playable.
 | Bomberman Land Touch! 2 (U) | Working | |
 | Dragon Quest Monsters Joker 2 (U) | Working | Wifi Battles only, not the World Monster Championship. |
 | Dramatic Dungeon - Sakura Taisen - Kimi Aru ga Tame (J) | Working | |
-| Elebits: The Adventures of Kai and Zero (U) | Working | | 
+| Elebits: The Adventures of Kai and Zero (U) | Working | |
+| Final Fantasy Crystal Chronicles: Echoes of Time (E) | Working | | 
 | Gauntlet (U, E) | Working | |
 | Jet Impulse (J) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
