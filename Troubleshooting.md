@@ -1,4 +1,4 @@
-**Other languages:** [[中文|Troubleshooting (中文)]], [[Русский|Troubleshooting (Русский)]],  
+**Other languages:** [[中文|Troubleshooting (中文)]], [[Русский|Troubleshooting (Русский)]] 
   
 ### Error Codes  
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
