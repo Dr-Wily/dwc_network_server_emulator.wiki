@@ -27,6 +27,7 @@ Working is defined as matchmaking and friend games being playable.
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
 | Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.
 | Metroid Prime Hunters (U, J) | Working | Voice chat untested |
+| Monster Rancher DS (U) | Working | |
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
