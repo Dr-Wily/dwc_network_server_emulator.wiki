@@ -1,3 +1,14 @@
+Note: In certain games, the server will return a specific DLC based on the date set on your DS. Most notably, the Pokémon Mystery Gifts. To access specific items in cases like these, you will need to follow a simple process:
+
+1. Find the code for your game. One option is by looking at the code on the front of your retail cartridge. For example, Pokémon Platinum (US) has the code "NTR-CPUE-USA". The code you want is the four-letter one in  the middle, in this case "CPUE".
+2. Go to the "dlc" folder in the repository, and locate the folder named with this four-letter code. Open it.
+3. Find the specific DLC item you want in the "_list.txt" document located in the folder. Note its line number.
+4. Now set your DS system date to the day of the year matching this number.
+
+For example, if I wanted item number 8 for Pokémon Platinum, I would set the date to the 8th of January. If I wanted item number 42 for Pokémon Diamond, I would set the date to the 11th of February. Note that for numbers higher than 59, the year will have an effect, as day 60 can be either the 29th of February or the 1st of March depending on whether you choose a leap year. 
+
+***
+
 Download content for the following games is available on the public test server:  
   
 | Game ID | Name |
