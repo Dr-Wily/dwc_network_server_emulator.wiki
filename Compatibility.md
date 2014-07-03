@@ -32,6 +32,9 @@ Working is defined as matchmaking and friend games being playable.
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
+| Pokémon Black, White, Black 2, and White 2 | Partially working | GTS works. Direct comm should too but needs more testing. Battle videos and Subway coming soon. |
+| Pokémon Diamond & Pearl | Partially working | Direct communications and GTS are up. Battle tower coming soon |
+| Pokémon Platinum, HeartGold & SoulSilver | Partially working | WiFi plaza needs the unimplemented peer chat protocol. Battle videos coming soon |
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Ragnarok DS (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
