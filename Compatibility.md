@@ -28,7 +28,7 @@ Working is defined as matchmaking and friend games being playable.
 | Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.
 | Metroid Prime Hunters (U, J) | Working | Voice chat untested |
 | Monster Rancher DS (U) | Working | |
-| Panzer Tactics DS (E) | Working | WFCReplay 0.5 fails generate working patch (1/07/2014) |
+| Panzer Tactics DS (E) | Working | WFCReplay 0.5 fails to generate working patch (1/07/2014) |
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
