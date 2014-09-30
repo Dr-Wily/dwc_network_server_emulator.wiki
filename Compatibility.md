@@ -35,6 +35,7 @@ Working is defined as matchmaking and friend games being playable.
 | Pokémon Black, White, Black 2, and White 2 | Partially working | Direct corner, GTS and battle videos work. Random matchup needs testing. Subway coming soon. See https://github.com/mm201/pkmnFoundations for the latest progress. |
 | Pokémon Diamond & Pearl | Partially working | Direct corner and GTS work. Battle tower coming soon. |
 | Pokémon Platinum, HeartGold & SoulSilver | Partially working | Direct corner, GTS, and battle videos work. WiFi plaza is not implemented. Battle tower coming soon. |
+| Prey The Stars (U) | Working | |
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Ragnarok DS (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
