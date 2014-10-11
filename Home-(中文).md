@@ -11,7 +11,7 @@
 3. 进入选项  
 4. 选择"Erase Nintendo WFC Configuration"（清除任天堂WFC设置）。（见图一）。跟随操作制作一个新的FC码在新的服务器上为所有的游戏。这个操作是针对每台主机的而不是每个游戏有效。  
 5. 建立一个新的无线接入点连接。  
-6. 设置"Auto-obtain DNS"为”no”同时插入**75.127.5.215**作为主DSN（Primary DNS ）和从DNS（Secondary DNS）。留下"Auto-obtain IP" 自动获取IP为“Yes”见图2.  
+6. 设置"Auto-obtain DNS"为”no”同时插入**104.131.93.87**作为主DSN（Primary DNS ）和从DNS（Secondary DNS）。留下"Auto-obtain IP" 自动获取IP为“Yes”见图2.  
 7. 保存设置并退出菜单。  
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/x7dfPVw.png)  
 
@@ -35,7 +35,7 @@ Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。
 
 1. 进入网络设置选择你使用的网络连接。  
 2. 设置自动获取DNS（"Auto-obtain DNS"）为NO  
-3. 插入**75.127.5.215**为主DNS和从DNS  
+3. 插入**104.131.93.87**为主DNS和从DNS  
 4. 保存设置，连接测试会立刻执行并提示失败。  
 5. 为了开启网络连接，需要安装此工具[offline network enabler](http://save-nintendo-wifi.com/net_enabler.zip) 到你的sd卡或者usb设备并且通过Homebrew Channel 运行。只需要把解压的文件放到你的sd卡或者usb设备根目录上就行。  
 6. 安装到你的sd工具[brainslug](http://save-nintendo-wifi.com/brainslug.zip)到你的sd卡。只需要解压缩到你的sd卡上。（此工具在usb设备上似乎工作）  
