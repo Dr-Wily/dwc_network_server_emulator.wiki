@@ -1,6 +1,6 @@
 **Other languages:**  [[中文|Home (中文)]], [[Русский|Home (Русский)]]
   
-Public test server available at **75.127.5.215**. This server is being actively developed, so it may go down or be restarted at times.  
+Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.  
 
 Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii/Wii U, your console must be able to run homebrew.
 
