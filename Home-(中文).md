@@ -13,7 +13,7 @@
 5. 建立一个新的无线接入点连接。  
 6. 设置"Auto-obtain DNS"为”no”同时插入**75.127.5.215**作为主DSN（Primary DNS ）和从DNS（Secondary DNS）。留下"Auto-obtain IP" 自动获取IP为“Yes”见图2.  
 7. 保存设置并退出菜单。  
-![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)  
+![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/x7dfPVw.png)  
 
 ### Action Replay DS(i)金手指工具  
 Action Replay DS（i）码是最可靠的方法忽视服务器验证的方法。你可以使用正版卡连接到新的服务器。所以你需要AR DSi、闪存卡或者模拟器来使用个人服务器。现在你也可以找到你想要玩的游戏Rom，当然不是每个游戏都是兼容的。  
