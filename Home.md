@@ -13,7 +13,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 3. Choose "Options".  
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game. 
 5. Set up a new wireless access point connection.  
-6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
+6. Set "Auto-obtain DNS" to "No" and insert **104.131.93.87** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
 7. Save your settings and exit the menu.  
 ![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/x7dfPVw.png)
 
@@ -36,7 +36,7 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
 2. Set "Auto-obtain DNS" to "No".  
-3. Insert **75.127.5.215** into Primary DNS and Secondary DNS.  
+3. Insert **104.131.93.87** into Primary DNS and Secondary DNS.  
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.  
 5. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
 6. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
