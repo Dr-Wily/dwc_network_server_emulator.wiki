@@ -15,7 +15,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 5. Set up a new wireless access point connection.  
 6. Set "Auto-obtain DNS" to "No" and insert **75.127.5.215** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
 7. Save your settings and exit the menu.  
-![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/wQSKR0U.png)
+![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/x7dfPVw.png)
 
 #### Action Replay DS(i)  
 Action Replay DS(i) codes are the most reliable method to bypass server verification. These will also allow retail cards to connect to the new server. You will need an Action Replay DS(i), flashcard or emulator to use these. For now, you will also need the ROM of the game you want to use. Almost every game, if not all, should be compatible at this point.  
