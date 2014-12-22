@@ -47,8 +47,10 @@ Working is defined as matchmaking and friend games being playable.
 | Steal Princess (U) | Working | |
 | Tetris DS (U) | Working | |
 | Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
-| WarioWare D.I.Y (U) | Working |Can Retrieve games |
+| WarioWare D.I.Y (U) | Working | Can Retrieve games |
 | Worms: Open Warfare 2 (E) | Working | |
+| Yu-Gi-Oh! 5D's World Championship 2009 - Stardust Accelerator (E/U/J) | Working | |
+| Yu-Gi-Oh! 5D's World Championship 2011 - Over the Nexus (E/U/J) | Not working | Requires additional gamestats server to work |
 
 ### **Wii**  
 | Game | Status | Notes |
