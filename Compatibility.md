@@ -34,9 +34,9 @@ Working is defined as matchmaking and friend games being playable.
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
-| Pokémon Black, White, Black 2, and White 2 | Partially working | Direct corner, GTS and battle videos work. Random matchup needs testing. Subway coming soon. See https://github.com/mm201/pkmnFoundations for the latest progress. |
-| Pokémon Diamond & Pearl | Partially working | Direct corner and GTS work. Battle tower coming soon. |
-| Pokémon Platinum, HeartGold & SoulSilver | Partially working | Direct corner, GTS, and battle videos work. WiFi plaza is not implemented. Battle tower coming soon. |
+| Pokémon Black, White, Black 2, and White 2 | Partially working | Wi-Fi Club, GTS, Random Matchup (free), Subway and battle videos work. Game Sync and Rating Battles not implemented. See https://github.com/mm201/pkmnFoundations for the latest progress. |
+| Pokémon Diamond & Pearl | Working | |
+| Pokémon Platinum, HeartGold & SoulSilver | Partially working | Wi-Fi Plaza and trainer rankings not implemented. |
 | Prey The Stars (U) | Working | |
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Ragnarok DS (U) | Working | |
