@@ -63,4 +63,5 @@ Working is defined as matchmaking and friend games being playable.
 | Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
 | Super Smash Bros: Brawl (U) | Working | |
 | Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
+| Tetris Party Deluxe (E) | Working | |
 | Worms: Battle Islands (U) | Not Working | Fails to connect with 98020. |
