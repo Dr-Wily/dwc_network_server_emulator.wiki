@@ -41,7 +41,8 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 5. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
 6. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
 
-#### Ocarina Code
-If you are using a USB loader, instead of the Brainslug app you can use this Ocarina code instead (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
+#### USB Loader
+USB Loader GX has a build in fix for the use of servers like wiimmfi, but is disabled by default so you will have to enable it.
+Or you van use the Ocarina code instead (since Brainslug is for disks only) (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
 
 If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)  
