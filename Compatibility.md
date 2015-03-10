@@ -56,11 +56,13 @@ Working is defined as matchmaking and friend games being playable.
 | Game | Status | Notes |
 | ------- | :----: | ----- |
 | Battalion Wars 2 (U) | Working | | 
+| Dragon Ball Z: Budokai Tenkaichi 3 (E) | Working | Seems to be very dependent on low latency between players |
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Endless Ocean 2: Adventures of the Deep (U) | Working | |
 | Mario Kart Wii (E) | Working | |
 | Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
 | Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
+| Samurai Warriors 3 (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
 | Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
 | Tetris Party Deluxe (E) | Working | |
