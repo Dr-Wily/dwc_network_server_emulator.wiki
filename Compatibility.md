@@ -57,6 +57,7 @@ Working is defined as matchmaking and friend games being playable.
 | ------- | :----: | ----- |
 | Battalion Wars 2 (U) | Working | | 
 | Dragon Ball Z: Budokai Tenkaichi 3 (E) | Working | Seems to be very dependent on low latency between players |
+| Eldar Saga (E) | Not Working | Requires further testing (15/03/2015) |
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Endless Ocean 2: Adventures of the Deep (U) | Working | |
 | Mario Kart Wii (E) | Working | |
