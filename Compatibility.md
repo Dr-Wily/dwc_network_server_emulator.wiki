@@ -51,6 +51,7 @@ Working is defined as matchmaking and friend games being playable.
 | Worms: Open Warfare 2 (E) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2009 - Stardust Accelerator (E/U/J) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2011 - Over the Nexus (E/U/J) | Not working | Requires additional gamestats server to work |
+| Mario & Sonic at the Olympic Winter Games | Working | |
 
 ### **Wii**  
 | Game | Status | Notes |
