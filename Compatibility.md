@@ -32,7 +32,7 @@ Working is defined as matchmaking and friend games being playable.
 | Monster Rancher DS (U) | Working | |
 | Panzer Tactics DS (E) | Working | WFCReplay 0.5 fails to generate working patch (1/07/2014) |
 | Picross 3D (U) | Working | |
-| Phantasy Star Zero (U) | Working | 52200 error happens when reconnecting. |
+| Phantasy Star Zero (U) | Working | |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
 | Pokémon Black, White, Black 2, and White 2 | Partially working | Wi-Fi Club, GTS, Random Matchup (free), Subway and battle videos work. Game Sync and Rating Battles are not implemented. See https://github.com/mm201/pkmnFoundations for the latest progress. |
 | Pokémon Diamond & Pearl | Working | |
@@ -52,6 +52,8 @@ Working is defined as matchmaking and friend games being playable.
 | Yu-Gi-Oh! 5D's World Championship 2009 - Stardust Accelerator (E/U/J) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2011 - Over the Nexus (E/U/J) | Not working | Requires additional gamestats server to work |
 | Mario & Sonic at the Olympic Winter Games | Working | |
+
+Note that *all* DS games (other than the Pokémon GTS) will give error 52200 when attempting to reconnect after exiting. See [#30](https://github.com/polaris-/dwc_network_server_emulator/issues/30).
 
 ### **Wii**  
 | Game | Status | Notes |
