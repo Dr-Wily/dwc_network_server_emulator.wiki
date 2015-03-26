@@ -32,7 +32,7 @@ Working is defined as matchmaking and friend games being playable.
 | Monster Rancher DS (U) | Working | |
 | Panzer Tactics DS (E) | Working | WFCReplay 0.5 fails to generate working patch (1/07/2014) |
 | Picross 3D (U) | Working | |
-| Phantasy Star Zero (U) | Working | If using WfcReplay, restart the game after disconnecting or a 52200 will happen when reconnecting. |
+| Phantasy Star Zero (U) | Working | 52200 error happens when reconnecting. |
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
 | Pokémon Black, White, Black 2, and White 2 | Partially working | Wi-Fi Club, GTS, Random Matchup (free), Subway and battle videos work. Game Sync and Rating Battles are not implemented. See https://github.com/mm201/pkmnFoundations for the latest progress. |
 | Pokémon Diamond & Pearl | Working | |
