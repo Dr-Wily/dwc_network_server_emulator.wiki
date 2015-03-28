@@ -10,6 +10,7 @@
 * **81010**: The server has been shut down or restarted for maintenance.
 * **84020**: QR Server unreachable. Probably not a problem on your end.
 * **86420**: A direct connection was attempted with another player but the connection failed. Possible reasons could be firewall, ports or latency.  
+* **98020**: The gamestats server is not implemented. If you have well-documented packet captures from the official WFC, you should [file an issue](https://github.com/polaris-/dwc_network_server_emulator/issues) with them and perhaps a volunteer programmer can implement it. For the time being, the game is unsupported.
 
 ### Port Forwarding
 The following ports are required for the server to connect to the servers:  
