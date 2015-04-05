@@ -51,7 +51,7 @@ Working is defined as matchmaking and friend games being playable.
 | Worms: Open Warfare 2 (E) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2009 - Stardust Accelerator (E/U/J) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2011 - Over the Nexus (E/U/J) | Not working | Requires additional gamestats server to work |
-| Mario & Sonic at the Olympic Winter Games | Working | |
+| Mario & Sonic at the Olympic Winter Games | Partialy Working | Rankings are not saved on server. |
 
 Note that *all* DS games (other than the Pokémon GTS) will give error 52200 when attempting to reconnect after exiting. See [#30](https://github.com/polaris-/dwc_network_server_emulator/issues/30).
 
