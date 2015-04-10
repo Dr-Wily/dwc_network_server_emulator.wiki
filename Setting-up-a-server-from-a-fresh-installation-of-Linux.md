@@ -10,7 +10,7 @@ git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
 
 You should see a file named "server-setup.sh" but you can't run it so type
 chmod +x server-setup.sh
-the
+then
 sudo chown root:root server-setup.sh
 
 Now you're good to go!
