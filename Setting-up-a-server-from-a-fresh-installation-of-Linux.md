@@ -6,15 +6,15 @@ To get started make sure the git package is installed by running "apt-get instal
 
 Once you've installed git, you have to grab the repo that's hosting it (which includes the apache-host directory and it's files)
 type:
-git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
+    git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
 
 You should see a file named "server-setup.sh" but you can't run it so type
-chmod +x server-setup.sh
+    chmod +x server-setup.sh
 then
-sudo chown root:root server-setup.sh
+    sudo chown root:root server-setup.sh
 
 Now you're good to go!
 Just call the script by typing path/to/server-setup.sh however if you're already inside dwc_network_server_emulator then type
-./server-setup.sh and follow the onscreen instructions and test
+    ./server-setup.sh and follow the onscreen instructions and test
 
 A fair word of warning: This script is still in it's testing stages so it might not work or some things might be broken. Please contact me if you're having problems. Remember, you must be on a FRESH/CLEAN installation of your favourite Linux flavour.
