@@ -5,12 +5,9 @@ This page is basically going to discuss my recent script I wrote which essential
 To get started make sure the git package is installed by running "apt-get install git"
 
 Once you've installed git, you have to grab the repo that's hosting it (which includes the apache-host directory and it's files)
-type:
+type:  
 
-
-
-
-git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
+    git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
 
 You should see a file named "server-setup.sh" but you can't run it so type
 
