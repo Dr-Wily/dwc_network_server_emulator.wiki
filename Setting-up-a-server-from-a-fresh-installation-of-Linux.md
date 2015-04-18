@@ -208,13 +208,4 @@ Now for the fun part,
 
     python master_server.py
 
-
-But wait, you're not done yet. Make sure that the script runs without error then open your internet browser on your localhost (it has to be done on the local host and not another computer) and go to 
-
-
-    localhost:9009/banhammer
-
-and put your login info you set a while ago. From here go to the whitelist page and put in whatever you want as the user ID, put the game ID whatever you want like (RMCJ) and the MAC to whatever you want without : so for example aaaaaaaaaaaaaa (the length doesn't matter) just make sure you can add SOMETHING to the white list database because its a bug in the current source code.
-
-
 Now try connecting a console to the server by setting the DNS to the IP of your server and try connecting with a new profile for a supported game like Mario Kart Wii. It should not return any errors. If you're having problems please post an issue and we'll help walk you through it all
