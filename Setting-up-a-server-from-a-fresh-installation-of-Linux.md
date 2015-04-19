@@ -1,41 +1,23 @@
------Script updated as of April 15, 2015 with some improvements-----
-This is my first writeup so forgive me if this page looks un-organized.
+-------script updated as of April 19th, 2015------
+This script is now stand-alone and is not integrated into the main repo or my repo for that matter
 
-This page is basically going to discuss my recent script I wrote which essentially allows you to set up an ALTWFC based server on your very own Linux box. I've tested with a FRESH (yes this is the keyword to make this script work) install of Ubuntu, and even Raspbian Wheezy. This script is constantly being updated.
+open a terminal window and type the following
 
-To get started make sure the git package is installed by running "apt-get install git"
+    wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
 
-Once you've installed git, you have to grab the repo that's hosting it (which includes the apache-host directory and it's files)
-type:  
+Make the script able to execute by typing
 
-    git clone http://github.com/kyle95wm/dwc_network_server_emulator.git
+    chmod +x install.sh
 
-You should see a file named "server-setup.sh" but you can't run it so type
+Finally run the script as root by typing
 
+    sudo path/to/install.sh
 
-    chmod +x server-setup.sh
-then
-
-
-    sudo chown root:root server-setup.sh
-
-Now you're good to go!
-Just call the script by typing 
-
-    path/to/server-setup.sh 
-
-however if you're already inside dwc_network_server_emulator then type
-
-
-    ./server-setup.sh 
-and follow the onscreen instructions and test
-
-A fair word of warning: This script is still in it's testing stages so it might not work or some things might be broken. Please contact me if you're having problems. Remember, you must be on a FRESH/CLEAN installation of your favourite Linux flavour.
+NOTE: the script will not run unless you're root or you made the script executable
 
 
 
-
-
+NOTE 2: This script will attempt to clone the main repo. If it fails it will go to mine instead. The clone repo will be in a folder where you ran the script so keep that in mind
 
 
 
