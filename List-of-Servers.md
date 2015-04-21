@@ -1,0 +1,46 @@
+This is a page dedicated to a list of current servers that use ALTWFC's source code. 
+
+
+NOTE TO ANYONE EDITING THIS PAGE:
+
+
+There's a formatting convention needed to make everything look consistent such as:
+EXAMPLE!!!!
+
+Server Name: ALTWFC
+
+DNS: 104.131.93.87
+
+Rules? - yes/no/
+
+Rules: Put any server rules/notes you want here
+Status: Online (this part obviously should be updated by the owner of the server)
+
+
+
+
+
+
+Now for the official list of servers (will be updated constantly
+
+Server Name: ALTWFC
+
+DNS: 104.131.93.87
+
+Rules?: no
+
+Status: TBA
+
+
+
+Server Name: BeanJr-Fi
+
+DNS: 99.238.211.192 (will update if IP changes as it often does)
+
+Rules: Yes
+
+Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server.
+
+Status: Offline - will be online by end of April
+
+-----more servers coming soon-----
