@@ -41,6 +41,6 @@ Rules: Yes
 
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server.
 
-Status: Offline - will be online by end of April
+Status: Online now! - Known problems with match making please let us know
 
 -----more servers coming soon-----
