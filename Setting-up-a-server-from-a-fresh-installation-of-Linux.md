@@ -1,55 +1,31 @@
--------script updated as of April 19th, 2015------
-This script is now stand-alone and is not integrated into the main repo or my repo for that matter
+# Using the automated installer script
 
-open a terminal window and type the following
+* Grab a copy of the installer script:
 
     wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
 
-Make the script able to execute by typing
+* Flag the script as executable:
 
     chmod +x install.sh
 
-Finally run the script as root by typing
+* And run the script:
 
-    sudo path/to/install.sh
+    sudo ./install.sh
 
-NOTE: the script will not run unless you're root or you made the script executable
+NOTE: The script needs to run as root, as it has the capability to install various software necessary to run the server.
 
+# Installing manually
 
+To use the commands listed here as-is, you need to use a Linux distribution that uses APT as its package manager. If you want to use a different distribution you'll need to figure out how to install software yourself.
 
-NOTE 2: This script will attempt to clone the main repo. If it fails it will go to mine instead. The clone repo will be in a folder where you ran the script so keep that in mind
-
-
-
-
-DOING IT ALL MANUALLY
-
-
-
-
-
-So you wanna do it all manually as in hardcore? You got it!
-
-Note that a lot of the steps here are actually what the script is doing, but a few things will be slightly different too since we're going off the official repo of the server maintained by Nagato
-
-
-First order of business (you can just copy/paste these commands) you MUST be running an OS that supports apt-get (at least thats what I prefer) if you know how to work your own package manager, feel free to follow along.
-
-Update the repos
+First make sure everything is up-to-date:
 
     sudo apt-get update
-
-Now you COULD perform a system upgrade, but I guess it really depends on you
-
     sudo apt-get upgrade
-
-
 
 Once you've gotten your updates and upgrades out of the way, you need to install a few packages. Type:
 
-
     sudo apt-get install git python-2.7 python-twisted apache2 dnsmasq -y
-
 
 Once the installation is completed go to your ~ directory (we call it the home folder)
 
