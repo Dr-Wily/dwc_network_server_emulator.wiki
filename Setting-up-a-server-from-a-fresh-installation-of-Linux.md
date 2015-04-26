@@ -107,22 +107,28 @@ Once you're done setting up, restart Dnsmasq with:
 
 It should restart silently without errors.
 
+## Create Admin Credentials
 
-One LAST thing you need to do is go back to your dwc_network_server_emulator folder located in ~
+One last thing you can do before starting the server is create some administrator credentials so you can remotely login and perform actions such as banning. This is optional. To do so, create a file called `adminpageconf.json` next to the server script files.
 
-    cd
+    cd ~/dwc_network_server_emulator
+    nano adminpageconf.json
 
-    cd dwc_network_server_emulator
-
-You need to create a file in that folder named "adminpageconf.json" and it should look like
+The file should look like this:
 
     {"username":"yourusernamehere","password":"yourpasswordhere"}
 
-Change this to whatever you want (as in change the yourusernamehere and the yourpasswordhere parts)
+Change this to whatever you want (as in, change the "yourusernamehere" and the "yourpasswordhere").
 
+## Start the Server
 
-Now for the fun part,
+Finally, start the server by typing:
 
+    cd ~/dwc_network_server_emulator
     python master_server.py
 
-Now try connecting a console to the server by setting the DNS to the IP of your server and try connecting with a new profile for a supported game like Mario Kart Wii. It should not return any errors. If you're having problems please post an issue and we'll help walk you through it all
+Now you can try connecting to your server with any supported game! To do so, you must set your own server's IP (the one we previously used in the Dnsmasq configuration) as the Primary DNS Server in your DS' or Wii's Internet configuration.
+
+Do note that you cannot connect to your own sever with a profile created on the official servers or any other server, and you cannot connect to any other server with a profile created on your server. You must delete your save file and/or the DS WFC profile every time you switch server.
+
+If you run into issues, please ask in the #altwfc IRC channel in Rizon.
