@@ -43,7 +43,7 @@ This downloads a copy of the current state of the server scripts. It'll create a
 
     cd dwc_network_server_emulator
 
-## Setting up the Server
+## Setting up Apache
 
 First, we'll set up Apache to forward all relevant requests to our server. There are some pre-made config files that you can use. Copy them to your Apache's sites-available dir by typing:
 
@@ -53,52 +53,35 @@ After that, to prevent a problem with Apache complaining about not being able to
 
     sudo nano /etc/apache2/apache2.conf
 
-Add a line at the bottom of the file. Warning, this is case-sensitive!
+Add the following line at the bottom of the file. Warning, this is case-sensitive!
 
     ServerName localhost
 
 Exit by pressing CTRL+X, then confirm your edits with Y and Enter.
 
-Restart Apache with:
+Next, we'll enable the config files we copied over before. To do that, type:
+
+    a2ensite
+
+It'll give you a list of choices and ask you which to enable. Unless you have any specific reason not to, you can most likely just enable all of them by answering with:
+
+    *
+
+Then, type:
+
+    a2enmod proxy proxy_http
+
+This enables the reverse proxy functionality of Apache, which is needed for it to forward requests to and answers from our server.
+
+Once all that is done, we can restart Apache with:
 
     sudo service apache2 restart
 
 It should silently restart without errors.
 
-Next, we need to type in a few commands to get Apache to work with our Nintendo sites we copied over earlier.
-
-    a2ensite
-
-and
-
-    a2enmod
-
-
-are the 2 main commands but theres more to them than that.
-
-
-First, just like the copy command, substitute the different site names in when entering the command for a2ensite. The beauty now is that you can throw all the sites into one line in the CLI and it will activate all 4 hosts at once
-
-    a2ensite site1 site2 site3 site4
-
-etc etc. Hell you could just copy/paste the "list" apache gives you when you don't enter anything after a2ensite. However you do it is up to you.
-
-
-Now we're halfway there. We need to use 
-
-    a2enmod
-
-to enable some modules to make Apache restart without errors. I don't want to get into the technical details, but these sites are a "reverse proxy" if that means anything to you technically educated in Apache.
-
-    a2enmod proxy proxy_http
-
-This should enable all the modules required for the server to work.
-
-
-Hold on! You think we're done?!?!? Think again! We still need to set up............. our DNS server.
+## Setting up Dnsmasq
 
 This one is actually REALLY easy, but it took me a few times to figure out in the beginning.
-
 
 Edit the
 
