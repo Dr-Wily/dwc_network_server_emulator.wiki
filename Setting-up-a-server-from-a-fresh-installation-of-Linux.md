@@ -81,31 +81,31 @@ It should silently restart without errors.
 
 ## Setting up Dnsmasq
 
-This one is actually REALLY easy, but it took me a few times to figure out in the beginning.
+Edit Dnsmasq's config file with:
 
-Edit the
+    sudo nano /etc/dnsmasq.conf
+    
+Add the following line somewhere in the file, preferably below the provided example:
 
-    /etc/dnsmasq.conf
+    address=/nintendowifi.net/[IP]
 
-file and add the line to the bottom of the file that says:
+Instead of [IP] you should use your server's IP, either the local one if you just want to use the server within your LAN, or your actual external IP if you want people from the internet to connect to it.
 
-    address=/nintendowifi.net/$IP
+For example, if your server's IP was 192.168.0.15, you'd write:
 
-replace $IP (this was actually copy/pasted from one of the lines in the script) with EITHER your public IP (the one your ISP gives you) or your local machine's IP if you choose to only plan this server on your LAN
+    address=/nintendowifi.net/192.168.0.15
 
-For example if my IP was 12.34.56.78 then my line in the file would look like:
+You can find out your local IP by typing:
 
-    address=/nintendowifi.net/12.34.56.78
+    hostname -I
 
+Depending on your network and router, it may make sense to configure a static IP for your server. How you set this depends on your Linux distribution. On Debian or Ubuntu the relevant file to edit is `/etc/network/interfaces`.
 
-
-Now to top everything off restart all your services
-
-    sudo service apache2 restart
+Once you're done setting up, restart Dnsmasq with:
 
     sudo service dnsmasq restart
 
-You shouldn't get any errors.
+It should restart silently without errors.
 
 
 One LAST thing you need to do is go back to your dwc_network_server_emulator folder located in ~
