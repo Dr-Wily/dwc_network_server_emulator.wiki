@@ -1,14 +1,14 @@
 # Using the automated installer script
 
-* Grab a copy of the installer script:
+Grab a copy of the installer script:
 
     wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
 
-* Flag the script as executable:
+Flag the script as executable:
 
     chmod +x install.sh
 
-* And run the script:
+And run the script:
 
     sudo ./install.sh
 
