@@ -12,9 +12,11 @@ And run the script:
 
     sudo ./install.sh
 
-NOTE: The script needs to run as root, as it has the capability to install various software necessary to run the server.
+Note: The script needs to run as root, as it has the capability to install various software necessary to run the server.
 
 # Installing manually
+
+## Installing the Prerequisites
 
 To use the commands listed here as-is, you need to use a Linux distribution that uses APT as its package manager. If you want to use a different distribution you'll need to figure out how to install software yourself.
 
@@ -23,73 +25,47 @@ First make sure everything is up-to-date:
     sudo apt-get update
     sudo apt-get upgrade
 
-Once you've gotten your updates and upgrades out of the way, you need to install a few packages. Type:
+Once you've gotten your updates and upgrades out of the way, you need to install a few packages:
 
-    sudo apt-get install git python-2.7 python-twisted apache2 dnsmasq -y
+    sudo apt-get install git python-2.7 python-twisted apache2 dnsmasq
 
-Once the installation is completed go to your ~ directory (we call it the home folder)
+## Downloading the Server Scripts
 
+Once the installation is completed go to your home directory by just typing:
 
     cd
 
-
-The cd alone will bring you to your home folder FYI. Next type:
-
-
-
-    git clone <insert address of github repo here>
-
-
-So for example if we wanted to clone Nagato's repo we type
+Then clone this repository:
 
     git clone http://github.com/polaris-/dwc_network_server_emulator.git
 
-
-if typed correctly you should see a bunch of text and eventually when done, you do an ls and find a folder with the name of the repository.
+This downloads a copy of the current state of the server scripts. It'll create a directory with the same name of the repository, so enter that with:
 
     cd dwc_network_server_emulator
 
-is the command you need to type. From here go to the tools directory and then the apache-hosts by typing
+## Setting up the Server
 
+First, we'll set up Apache to forward all relevant requests to our server. There are some pre-made config files that you can use. Copy them to your Apache's sites-available dir by typing:
 
-    cd tools/apache-hosts/
+    cp tools/apache-hosts/* /etc/apache2/sites-available
 
-
-The reason we're in apache-hosts is we need to copy all the files from that folder to /etc/apache2/sites-available. I won't put the commands EXACTLY because theres currently a pull request to change the file names to add a .conf extension onto the end of them to make them work with Apache. For example if there was a file called bans.nintendowifi.net.conf we type (the file name is obviously made yp)
-
-    cp bans.nintendowifi.net.conf /etc/apache2/sites-available/bans.nintendowifi.net.conf
-
-
-Keep typing that above command but substitute the name of each file (gamestats2, gamestats.etc)
-
-
-Once we've copied the files, the next thing I like to tackle is the "nagging apache fqdn error". To do this we need to edit Apache's conf file and add a line at the bottom of it to tell Apache that our server is localhost. Don't worry I'll give you all the commands you need to type
-
+After that, to prevent a problem with Apache complaining about not being able to find the server's fully qualified domain name, we need to add a line into Apache's config file. Open it by typing:
 
     sudo nano /etc/apache2/apache2.conf
 
-
-You can use whatever editor you want but nano is the easiest to use.
-
-Add the line at the bottom of the file and have it say:
-
+Add a line at the bottom of the file. Warning, this is case-sensitive!
 
     ServerName localhost
 
-THE LINE ABOVE IS CASE SENSITIVE!!!
+Exit by pressing CTRL+X, then confirm your edits with Y and Enter.
 
-Assuming you're using nano hit ctrl+x then y then enter to save and close the file
-
-
-From here type
+Restart Apache with:
 
     sudo service apache2 restart
 
+It should silently restart without errors.
 
-to restart Apache for the first time. You should see that it restarts fine without errors. However we're not even close to being done yet. We've only just gotten our foot in the door.
-
-
-Next we need to type in a few commands to get Apache to work with our Nintendo sites we copied over earlier.
+Next, we need to type in a few commands to get Apache to work with our Nintendo sites we copied over earlier.
 
     a2ensite
 
