@@ -1,7 +1,5 @@
 **Other languages:** [[中文|Compatibility (中文)]]
   
-Matchmaking is being worked on at the moment and so it may not work properly with many games at the moment. 
-  
 Wikipedia contains an outdated list of WFC compatible games that can be tested: http://en.wikipedia.org/wiki/List_of_Nintendo_DS_Wi-Fi_Connection_games  
   
 Please note that any game that require additional game-specific servers will not work or will have missing/limited functionality including but not limited to things such as leaderboards or user-created content. Those are outside of the scope of this server but contributions to include support for those games are more than welcome. Such games will have a note down below.
