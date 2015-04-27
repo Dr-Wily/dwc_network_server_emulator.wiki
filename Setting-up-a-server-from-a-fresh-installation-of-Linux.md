@@ -47,7 +47,7 @@ This downloads a copy of the current state of the server scripts. It'll create a
 
 First, we'll set up Apache to forward all relevant requests to our server. There are some pre-made config files that you can use. Copy them to your Apache's sites-available dir by typing:
 
-    cp tools/apache-hosts/* /etc/apache2/sites-available
+    sudo cp tools/apache-hosts/* /etc/apache2/sites-available
 
 After that, to prevent a problem with Apache complaining about not being able to find the server's fully qualified domain name, we need to add a line into Apache's config file. Open it by typing:
 
@@ -61,7 +61,7 @@ Exit by pressing CTRL+X, then confirm your edits with Y and Enter.
 
 Next, we'll enable the config files we copied over before. To do that, type:
 
-    a2ensite
+    sudo a2ensite
 
 It'll give you a list of choices and ask you which to enable. Unless you have any specific reason not to, you can most likely just enable all of them by answering with:
 
@@ -69,7 +69,7 @@ It'll give you a list of choices and ask you which to enable. Unless you have an
 
 Then, type:
 
-    a2enmod proxy proxy_http
+    sudo a2enmod proxy proxy_http
 
 This enables the reverse proxy functionality of Apache, which is needed for it to forward requests to and answers from our server.
 
