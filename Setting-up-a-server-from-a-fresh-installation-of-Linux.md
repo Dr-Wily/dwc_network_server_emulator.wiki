@@ -12,7 +12,7 @@ And run the script:
 
     sudo ./install.sh
 
-Note: The script needs to run as root, as it has the capability to install various software necessary to run the server.
+Note: The script needs to run as root, as it has the capability to install various software necessary to run the server. It must also be run in your pwd (present working directory) otherwise the script will not let you run it. Your OS must support apt as a package manager for the script to run as well.
 
 # Installing manually
 
