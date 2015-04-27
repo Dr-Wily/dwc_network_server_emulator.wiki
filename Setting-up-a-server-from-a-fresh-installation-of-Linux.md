@@ -18,8 +18,6 @@ Note: The script needs to run as root, as it has the capability to install vario
 
 ## Installing the Prerequisites
 
-To use the commands listed here as-is, you need to use a Linux distribution that uses APT as its package manager. If you want to use a different distribution you'll need to figure out how to install software yourself.
-
 First make sure everything is up-to-date:
 
     sudo apt-get update
@@ -28,6 +26,14 @@ First make sure everything is up-to-date:
 Once you've gotten your updates and upgrades out of the way, you need to install a few packages:
 
     sudo apt-get install git python-2.7 python-twisted apache2 dnsmasq
+
+Note: Depending on your Linux distribution, you may need one or more different commands here. The above line should work on Ubuntu, and can be used with very minor modifications on Debian (remove the `-2.7` on python). The important thing is that you end up installing:
+
+* Apache
+* Dnsmasq
+* Python version 2
+* The Twisted framework for Python
+* Git
 
 ## Downloading the Server Scripts
 
