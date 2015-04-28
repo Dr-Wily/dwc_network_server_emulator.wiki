@@ -15,6 +15,7 @@ Working is defined as matchmaking and friend games being playable.
 | Advance Wars: Days of Ruin (U) | Working | |
 | Bomberman Land Touch! 2 (U) | Working | |
 | Club House Games (U) | Working | |
+| Diddy Kong Racing DS (U) | Working | |
 | Dragon Quest Monsters Joker 2 (U) | Working | Wifi Battles only, not the World Monster Championship. |
 | Dramatic Dungeon - Sakura Taisen - Kimi Aru ga Tame (J) | Working | |
 | Elebits: The Adventures of Kai and Zero (U) | Working | |
