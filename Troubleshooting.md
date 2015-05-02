@@ -4,11 +4,12 @@
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
 * **23404**: Internal server error - To server admins: This usually means that Apache's virtual hosts aren't found on the server (or if nas_server.py is using port 80 when Apache is also using it)
 * **23503**: Game server offline but reachable outside of game (i.e web server is up)
+* **23912**: User is banned from the server.
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
 * **52100-52103**: Your DS can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
 * **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
 * **60000**: Error relating to your user profile. Most likely, you're trying to connect to the custom server using save data that still has your Friend Code from the official server stored in it. On the DS, you should be able to fix this by deleting your NWFC Configuration as described [[here|Home]], on the Wii you either have to delete your save file for the game you're trying to connect with or manually remove friend code information by editing your save file. This may improve in the future.
-* **61020**: Profile Server unreachable. Probably not a problem on your end. Also could mean profile is banned
+* **61020**: Profile Server unreachable. Probably not a problem on your end.
 * **61070**: Profile Server unreachable
 * **81010**: The server has been shut down or restarted for maintenance.
 * **84020**: QR Server unreachable. Probably not a problem on your end.
