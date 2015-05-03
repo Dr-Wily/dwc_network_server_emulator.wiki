@@ -133,6 +133,12 @@ Finally, start the server by typing:
     cd ~/dwc_network_server_emulator
     python master_server.py
 
+Note: Before attempting this do an "ls -l" outside of the directory "dwc_network_server_emulator" and see if the git is being owned by root. If it IS you'll have to change this so that it is owned by you by typing:
+
+    sudo chown yourusername:yourusername dwc_network_server_emulator/ -R
+
+What this will do is recursively make every file inside of that directory owned by you and the group you're in (usually your username)
+
 Now you can try connecting to your server with any supported game! To do so, you must set your own server's IP (the one we previously used in the Dnsmasq configuration) as the Primary DNS Server in your DS' or Wii's Internet configuration.
 
 Do note that you cannot connect to your own sever with a profile created on the official servers or any other server, and you cannot connect to any other server with a profile created on your server. You must delete your save file and/or the DS WFC profile every time you switch server.
