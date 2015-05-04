@@ -27,9 +27,12 @@ Server Name: ALTWFC
 
 DNS: 104.131.93.87
 
+
 Rules?: no
 
-Status: TBA
+
+Status: Online
+
 
 
 
@@ -39,7 +42,9 @@ DNS: 99.238.211.192 (will update if IP changes as it often does)
 
 Rules: Yes
 
-Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server.
+
+Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
+
 
 Status: Online now! - Known problems with match making please let us know
 
