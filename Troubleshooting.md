@@ -12,7 +12,7 @@
 * **60000**: Error relating to your user profile. Most likely, you're trying to connect to the custom server using save data that still has your Friend Code from the official server stored in it. On the DS, you should be able to fix this by deleting your NWFC Configuration as described [[here|Home]], on the Wii you either have to delete your save file for the game you're trying to connect with or manually remove friend code information by editing your save file. This may improve in the future.
 * **61020**: Profile Server unreachable. Probably not a problem on your end.
 * **61070**: Profile Server unreachable
-* **81010**: The server has been shut down or restarted for maintenance.
+* **81010**: The server has been shut down or restarted for maintenance. This error can also mean you were kicked from the server
 * **84020**: QR Server unreachable. Probably not a problem on your end.
 * **86420**: A direct connection was attempted with another player but the connection failed. Possible reasons could be firewall, ports or latency.  
 * **98020**: The gamestats server is not implemented. If you have well-documented packet captures from the official WFC, you should [file an issue](https://github.com/polaris-/dwc_network_server_emulator/issues) with them and perhaps a volunteer programmer can implement it. For the time being, the game is unsupported.
