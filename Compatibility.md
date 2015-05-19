@@ -1,4 +1,5 @@
 **Other languages:** [[中文|Compatibility (中文)]]
+
 There's a complete list of WFC compatible games (Wii, NDS/i) from English regions over at Nintendo's site:
 http://www.nintendo.com/consumer/gameslist/en/games-wifi.jsp
   
