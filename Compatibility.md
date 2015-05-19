@@ -37,6 +37,7 @@ Working is defined as matchmaking and friend games being playable.
 | Jet Impulse (J) | Working | |
 | Jump Ultimate Stars (J) | Working | Voice chat untested |
 | The Legend of Zelda: Phantom Hourglass (U, E) | Working | |
+| Mario & Sonic at the Olympic Winter Games | Partialy Working | Rankings are not saved on server. |
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
 | Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.|
 | Metroid Prime Hunters (U, J) | Working | Voice chat untested |
@@ -64,7 +65,7 @@ Working is defined as matchmaking and friend games being playable.
 | Worms: Open Warfare 2 (U/E) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2009 - Stardust Accelerator (E/U/J) | Working | |
 | Yu-Gi-Oh! 5D's World Championship 2011 - Over the Nexus (E/U/J) | Not working | Requires additional gamestats server to work |
-| Mario & Sonic at the Olympic Winter Games | Partialy Working | Rankings are not saved on server. |
+
 
 Note that *all* DS games (other than the Pokémon GTS) will give error 52200 when attempting to reconnect after exiting. See [#30](https://github.com/polaris-/dwc_network_server_emulator/issues/30).
 
