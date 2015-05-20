@@ -18,7 +18,6 @@ Working is defined as matchmaking and friend games being playable.
 | Game | Status | Notes|
 | ------- | :----: | ----- |
 | Advance Wars: Days of Ruin (U) | Working | |
-| Alice in Wonderland (U) | Not Working | Uses retired DGamer.com server |
 | Big Bang Mini (U/E) | Not Working | Requires additional gamestats server to work. |
 | Bomberman Land Touch! 2 (U) | Working | |
 | Castlevania: Portrait of Ruin (E) | Working | |
@@ -69,6 +68,8 @@ Working is defined as matchmaking and friend games being playable.
 
 
 Note that *all* DS games (other than the Pokémon GTS) will give error 52200 when attempting to reconnect after exiting. See [#30](https://github.com/polaris-/dwc_network_server_emulator/issues/30).
+
+Another note: All Disney DS games with the DGamer.com service got their online features removed (at least the ones through DGamer) in 2013 when Disney shut it down. (Ex. Alice in Wonderland, Club Penguin etc.)
 
 ### **Wii**  
 | Game | Status | Notes |
