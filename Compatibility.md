@@ -24,7 +24,7 @@ Working is defined as matchmaking and friend games being playable.
 | Castlevania: Portrait of Ruin (E) | Working | |
 | Club House Games (U) | Working | |
 | Cookie & Cream (E) | Working | |
-| Custom Robo Arena (E) | Not Working | Discovers friend online. Cycles at "looking for players" |
+| Custom Robo Arena (U/E) | Not Working | Discovers friend online. Cycles at "looking for players". Suspect additional server is needed. |
 | Dawn of Heroes (U) | Working | |
 | Diddy Kong Racing DS (U) | Working | |
 | Dragon Quest Monsters Joker 2 (U) | Working | Wifi Battles only, not the World Monster Championship. |
