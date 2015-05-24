@@ -48,7 +48,7 @@ Working is defined as matchmaking and friend games being playable.
 | Planet Puzzle League/Puzzle League DS (U, E) | Working | |
 | Pokémon Black, White, Black 2, and White 2 | Partially working | Wi-Fi Club, GTS, Subway and battle videos work. Random Matchup players aren't being matchmade. Game Sync and Rating Battles are not implemented. See https://github.com/mm201/pkmnFoundations for the latest progress. |
 | Pokémon Diamond & Pearl | Working | |
-| Pokémon Mystery Dungeon Explorers of Time (U, E) | Working/Not working (E) | (U) version supports Wonder Mail, but Go Rescue and Trade Team is untested.  (E) disconnects (Error code 52100) |
+| Pokémon Mystery Dungeon Explorers of Time (U, E) | Working | Supports Wonder Mail, but Go Rescue and Trade Team is uncertain. |
 | Pokémon Platinum, HeartGold & SoulSilver | Partially working | Wi-Fi Plaza and trainer rankings are not implemented. |
 | Prey The Stars (U) | Working | |
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
