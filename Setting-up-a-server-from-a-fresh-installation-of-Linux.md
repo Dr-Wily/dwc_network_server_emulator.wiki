@@ -20,7 +20,7 @@ Note: Before attempting to run the master_server.py do an "ls -l" outside of the
 
 What this will do is recursively make every file inside of that directory owned by you and the group you're in (usually your username)
 
-NOTE 2: The script is being maintained by me (kyle95wm) so please go to the dec_network_installer repo and post any issues you may have, or suggestions for new enhancements to the script.
+NOTE 2: The script is being maintained by me (kyle95wm) so please go to the dwc_network_installer repo and post any issues you may have, or suggestions for new enhancements to the script.
 
 # Installing manually
 
