@@ -14,7 +14,7 @@ And run the script:
 
 Note: The script needs to run as root, as it has the capability to install various software necessary to run the server. It must also be run in your pwd (present working directory) otherwise the script will not let you run it. Your OS must support apt as a package manager for the script to run as well.
 
-Note: Before attempting this do an "ls -l" outside of the directory "dwc_network_server_emulator" and see if the git is being owned by root. If it IS you'll have to change this so that it is owned by you by typing:
+Note: Before attempting to run the master_server.py do an "ls -l" outside of the directory "dwc_network_server_emulator" and see if the git is being owned by root. If it IS you'll have to change this so that it is owned by you by typing:
 
     sudo chown yourusername:yourusername dwc_network_server_emulator/ -R
 
