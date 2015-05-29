@@ -46,6 +46,6 @@ Rules: Yes
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
 
 
-Status: OFFLINE FOR EXTENDED MAINTINENCE
+Status: Online
 
 -----more servers coming soon-----
