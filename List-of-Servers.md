@@ -5,6 +5,8 @@
 
 Now for the official list of servers : (will be updated constantly)
 
+--------------------------------------------------------------------------------------------------------------
+
 Server Name: ALTWFC
 
 DNS: 104.131.93.87
