@@ -36,9 +36,7 @@ DNS: 185.13.37.244
 
 Rules: Yes
 
-Rules/Notes: All codes that give you an advantage are forbidden on Worldwides, you will get banned if you get caught.
-
-Have fun on my WFC :)
+Rules/Notes: All codes that give you an advantage are forbidden on Worldwides, you will get banned if you get caught. Have fun on my server :)
 
 Status: Online
 
