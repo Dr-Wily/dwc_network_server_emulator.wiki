@@ -27,10 +27,15 @@ Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from 
 Status: Online
 
 Server Name: Starlight WFC
+
 DNS: 185.13.37.244
+
 Rules: Yes
+
 Rules/Notes: Hacking in WW isn't allowed and all codes that give you an advantage/disturb others players.
+
 Have fun on my WFC :)
+
 Status: Online
 
 -----more servers coming soon-----
