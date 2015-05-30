@@ -3,8 +3,6 @@
 **NOTE TO ANYONE EDITING THIS PAGE:**
 **There's a formatting convention needed to make everything look consistent.**
 
---------------------------------------------------------------------------------------------------------------
-
 Now for the official list of servers : (will be updated constantly)
 
 Server Name: ALTWFC
