@@ -22,14 +22,22 @@ Status : Online/Offline
 Now for the official list of servers : (will be updated constantly)
 
 Server Name: ALTWFC
+
 DNS: 104.131.93.87
+
 Rules?: no
+
 Status: Online
 
 Server Name: BeanJr-Fi
+
 DNS: 99.238.211.192 (will update if IP changes as it often does)
+
 Rules: Yes
-Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
+
+Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you 
+hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
+
 Status: Online
 
 Server Name: Starlight WFC
