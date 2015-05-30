@@ -6,11 +6,17 @@
 **EXAMPLE!!!!**
 
 --------------------------------------------------------------------------------------------------------------
+
 Server Name: Name of your server
+
 DNS: IP of your server
+
 Rules? - yes/no/
+
 Rules: Put any server rules/notes you want here
+
 Status : Online/Offline
+
 --------------------------------------------------------------------------------------------------------------
 
 Now for the official list of servers : (will be updated constantly)
