@@ -30,7 +30,7 @@ Status: Online
 
 --------------------------------------------------------------------------------------------------------------
 
-Server Name: Starlight WFC
+Server Name: Starlight Connection
 
 DNS: 185.13.37.244
 
