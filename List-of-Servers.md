@@ -1,21 +1,7 @@
 **This is a page dedicated to a list of current servers that use ALTWFC's source code. **
 
 **NOTE TO ANYONE EDITING THIS PAGE:**
-
-**There's a formatting convention needed to make everything look consistent such as:**
-**EXAMPLE!!!!**
-
---------------------------------------------------------------------------------------------------------------
-
-Server Name: Name of your server
-
-DNS: IP of your server
-
-Rules? - yes/no/
-
-Rules: Put any server rules/notes you want here
-
-Status : Online/Offline
+**There's a formatting convention needed to make everything look consistent.**
 
 --------------------------------------------------------------------------------------------------------------
 
