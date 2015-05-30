@@ -3,9 +3,9 @@
 ### Error Codes  
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
 * **20102**: ALTWFC access denied for banned user
+* **20103**: UserID/console creation denied for banned user.
 * **23404**: Internal server error - To server admins: This usually means that Apache's virtual hosts aren't found on the server (or if nas_server.py is using port 80 when Apache is also using it)
 * **23503**: Game server offline but reachable outside of game (i.e web server is up)
-* **23913**: UserID/console creation denied for banned user.
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
 * **52100-52103**: Your DS can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
 * **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
