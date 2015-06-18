@@ -1,0 +1,1 @@
+Go Here > https://github.com/mm201/pkmnFoundations/wiki/Creating-a-pkmnFoundations-server <
