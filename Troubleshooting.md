@@ -28,7 +28,7 @@
 * **98020**: Le serveur _gamestats_ n'est pas implémenté. Ce serveur s'occupe des scores et autres statistiques lié a un profil de joueur. Si vous êtes en mesure d'eefectuer une capture paquets et/ou que vous avez déjà des captures provenant des serveurs WFC officiels de Nintendo, vous pouvez [les déposer içi](https://github.com/polaris-/dwc_network_server_emulator/issues) pour qu'un jour l'âme charitable d'un développeur se penche dessus. Mais pour l'instant ce serveur n'est pas encore disponible.
 
 ### Redirection de port
-Le serveur et la Box de votre FAI (dans le cas d'une configuration online) a besoin de communiqué au traver des port suivant pour que tout fonctionne correctement :  
+Le serveur et la Box de votre FAI (dans le cas d'une configuration online) a besoin de communiquer au travers des ports suivants pour que tout fonctionne correctement :  
 **en TCP**  
 Accepté le trafique entrant et sortant sur les port suivants : 28910, 29900, 29901, 29920, 80, et 443. 
 
