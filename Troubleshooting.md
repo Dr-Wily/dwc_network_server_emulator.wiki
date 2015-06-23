@@ -1,5 +1,5 @@
 ### Error Codes  
-* **20100**: La connexion au point d’accès fonctionne, mais la connexion au serveur WFC ne peut pas être effectuée. Soit vos DNS ne sont pas bien configurés sur la Wi, soit la Wii tente de se connecter aux anciens serveurs de Nintendo (lorsque vous changez les DNS sur la Wii, il faut la redémarrer. Sinon elle reste sur les anciens DNS, même si vous en avez réglé de nouveaux). Enfin, bien vérifié que le scryptage SSL est désactivé via Brainslug (avec un jeu orriginal, ou la patch "_NoSSL_" d'USB Loader GX.
+* **20100**: La connexion au point d’accès fonctionne, mais la connexion au serveur WFC ne peut pas être effectuée. Soit vos DNS ne sont pas bien configurés sur la Wi, soit la Wii tente de se connecter aux anciens serveurs de Nintendo (lorsque vous changez les DNS sur la Wii, il faut la redémarrer. Sinon elle reste sur les anciens DNS, même si vous en avez réglé de nouveaux). Enfin, bien vérifier que le cryptage SSL est désactivé via Brainslug (avec un jeu original, ou la patch "_NoSSL_" d'USB Loader GX.
 
 * **20102**: Accès refusé.
 
