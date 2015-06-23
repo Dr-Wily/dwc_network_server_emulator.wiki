@@ -20,7 +20,7 @@ Note : avant de tenter de lancer "_master_server.py_" faites un "_ls -l_" sur le
 
 Ce n'est pas obligatoire si vous ouvrez une console en root et que vous lancez le serveur depuis celle-ci. Mais dans le cas d'un démarrage automatique ou d'un lancement du serveur autre que dans une console root, vous devrez effectuer cette opération.
 
-NOTE 2: le script est maintenu par kyle95wm si vous constatez le moindre bug ou si vous avez des suggestion n'hésitez pas a poster tout ça dans la section "issue" du dépot dwc_network_installer.
+NOTE 2: le script est maintenu par kyle95wm si vous constatez le moindre bug ou si vous avez des suggestion n'hésitez pas a poster tout ça dans la section "issue" du [dwc_network_installer](https://github.com/kyle95wm/dwc_network_installer).
 
 # Installation manuelle
 
@@ -31,11 +31,11 @@ Premièrement assurez vous que tout est a jour :
     sudo apt-get update
     sudo apt-get upgrade
 
-Une fois cela fait, il y  besoin d'installer quelques paquets :
+Une fois cela fait, il y a besoin d'installer quelques paquets :
 
     sudo apt-get install git python-2.7 python-twisted apache2 dnsmasq
 
-Note: Selon la version de linux vous aurez peu être besoin de taper des commandes suplémentaire. Les lignes suivante devraient fonctionné sur Ubuntu et autre "Debian-like" (retirez le `-2.7` pour python). Le plus important est d'installer les paquets suivants :
+Note: Selon la version de linux vous aurez peu être besoin de taper des commandes supplémentaires. Les lignes suivantes devraient fonctionner sur Ubuntu et autres "Debian-like" (retirez le `-2.7` pour python). Le plus important est d'installer les paquets suivants :
 
 * Apache
 * Dnsmasq
@@ -45,7 +45,7 @@ Note: Selon la version de linux vous aurez peu être besoin de taper des command
 
 ## Téléchargement des script du serveur
 
-Une fois les paquets installé allé dans votre répertoire Homme (ou /root si vous êtes loggé en root) en tapant :
+Une fois les paquets installés allez dans votre répertoire Homme (ou /root si vous êtes loggé en root) en tapant :
 
     cd
 
@@ -53,13 +53,13 @@ Ensuite clonez ce dépot Github:
 
     git clone http://github.com/dr-wily/dwc_network_server_emulator.git
 
-Cela va télécharger une copie du dépôt sur votre machine Linux. Elle sera installée dans le répertoire courant sous le nom de wc_network_server_emulator. Un fois le téléchargement effectuer entrez dans le répertoire en tapant :
+Cela va télécharger une copie du dépôt sur votre machine Linux. Elle sera installée dans le répertoire courant sous le nom de _dwc_network_server_emulator_. Un fois le téléchargement effectué entrez dans le répertoire en tapant :
 
     cd dwc_network_server_emulator
 
 ## Configuration d'Apache
 
-Premièrement il faut configurer Apache pour qu'il renvois toute les requêtes vers le moteur du serveur. Les fichiers de conf sont déjà fait et utilisables tel quels. Copiez les dans le répertoire d'Apache "_sites-available_" en tapant (sudo est pour les utilisateurs d'Ubuntu, pas de Debian) :
+Premièrement il faut configurer Apache pour qu'il renvois toute les requêtes vers le moteur du serveur. Les fichiers de conf sont déjà fait et utilisables tel quels (présent dans le répertoire _tools/apache-hosts_ de _dwc_network_server_emulator_. Copiez les dans le répertoire d'Apache "_sites-available_" en tapant (sudo est pour les utilisateurs d'Ubuntu, pas de Debian) :
 
     sudo cp tools/apache-hosts/* /etc/apache2/sites-available
 
@@ -71,9 +71,9 @@ Ajoutez la ligne suivant a la toute fin du fichier (attention c'est sensible à 
 
     ServerName localhost
 
-Sortez de nano en tapant "CTRL+X", et confirmé la sauvegarde des modification en tapant "Y".
+Sortez de nano en tapant "CTRL+X", et confirmez la sauvegarde des modification en tapant "Y".
 
-Ensuite on active la configuration du serveur WWFC que l'on a copier précédemment (le dépôt git). Tapez :
+Ensuite on active la configuration du serveur WFC que l'on a copié précédemment (le dépôt git). Tapez :
 
     sudo a2ensite
 
@@ -93,7 +93,7 @@ Il devrait redémarrer sans erreur si tout va bien.
 
 ## Installation de DNSmasq
 
-Dnsmasq va servir a rediriger les requêtes d'URL demandées par les Wii/DS vers votre serveur plutôt que vers ceux de Nintendo. Éditez le fichier de configuration de Dnsmasq comme ceci :
+Dnsmasq va servir à rediriger les requêtes d'URL demandées par les Wii/DS vers votre serveur plutôt que vers ceux de Nintendo. Éditez le fichier de configuration de Dnsmasq comme ceci :
 
     sudo nano /etc/dnsmasq.conf
     
@@ -101,7 +101,7 @@ Ajoutez la ligne suivante dans le fichier de conf, de préférence comme l’exe
 
     address=/nintendowifi.net/[IP]
 
-_[IP]_ est à remplacer par l'adresse IP de votre serveur si vous désirez l'utiliser pour le jeu en LAN, ou par votre adresse IP externe (celle fourni par votre FAI) si vous prévoyé d'en faire un serveur pour du jeu Online. ( dans ce cas, n'oubliez pas d'ouvrir les port nécessaires pour que les clients Wii ou DS puissent joindre votre serveur depuis l’extérieur.)
+_[IP]_ est à remplacer par l'adresse IP de votre serveur si vous désirez l'utiliser pour le jeu en LAN, ou par votre adresse IP externe (celle fourni par votre FAI) si vous prévoyez d'en faire un serveur pour du jeu Online. ( dans ce cas, n'oubliez pas d'ouvrir les port nécessaires pour que les clients Wii ou DS puissent joindre votre serveur depuis l’extérieur)
 
 par exemple, si l'adresse IP de votre serveur est 192.168.0.15, vous devez mettre dans le fichier dnsmasq.conf :
 
@@ -111,17 +111,17 @@ Pour connaitre l'IP de votre serveur (si vous ne l'avez pas configurée et qu'el
 
     hostname -I
 
-Il est conseillé d'éditer le fichier `/etc/network/interfaces` qui est le fichier de configuration du réseau sous Debian/Ubuntu, pour y réglé une adresse IP fixe. Sinon, a chaque changement d'IP le serveur WFC ne sera aps en mesure de renvoyer correctement le trafique réseau.
+Il est conseillé d'éditer le fichier `/etc/network/interfaces` qui est le fichier de configuration du réseau sous Debian/Ubuntu, pour y régler une adresse IP fixe. Sinon, à chaque changement d'IP le serveur WFC ne sera pas en mesure de router correctement le trafique réseau.
 
-Une fois que DNSmasq est configuré, redemarré le :
+Une fois que DNSmasq est configuré, redémarrez le :
 
     sudo service dnsmasq restart
 
-Il devrait redémarré sans erreur.
+Il devrait redémarrer sans erreur.
 
-## Création des accès administrateur
+## Création de l'accès administrateur
 
-La dernière chose a faire avant de démmarer le serveur est de créer les acces administrateur pour utiliser le système de banissement et observé les connection. Ce n'est pas obligatoire pour le bon fonctionnment du serveur WFC, mas c'est tout de même bien pratique pour voir qui/quoi est connecté.
+La dernière chose a faire avant de démarrer le serveur est de créer les accès administrateur pour utiliser le système de bannissement et observer les connexions via un navigateur Web. Ce n'est pas obligatoire pour le bon fonctionnement du serveur WFC, mais c'est tout de même bien pratique pour voir qui/quoi est connecté.
 Vous devez créer un fichier nommé _adminpageconf.json_ qui sera placé dans le répertoire _/dwc_network_server_emulator_. Pour cela :
 
     cd ~/dwc_network_server_emulator
@@ -131,7 +131,7 @@ Le contenu du fichier _adminpageconf.json_ doit être le suivant :
 
     {"username":"votre_nom_d_utilisateur","password":"votre_mot_de_passe"}
 
-Adapté ces paramètre avec ce que vous voulez (changez le champs "votre_nom_d_utilisateur" et le champs "votre_mot_de_passe").
+Adaptez ces paramètres avec ce que vous voulez (changez le champs "votre_nom_d_utilisateur" et le champs "votre_mot_de_passe").
 
 ## Démarrage du serveur
 
@@ -144,14 +144,14 @@ Pour vérifier que votre serveur fonctionne correctement, vous devez aller dans 
 
 Vos Wii devront avoir une IP de ce genre 192.168.0.xxx (xxx compris entre 1 et 254, en excluant 15). Les DNS de la Wii devront être réglés sur l'IP de votre serveur (ici 192.168.0.15). Voici une configuration type sur une Wii :
 
-IP : 192.168.0.20
-Masque : 255.255.255.0
-Passerelle : 192.168.0.15
-DNS1 : 192.168.0.15
-DNS2 : 192.168.0.15
+*IP : 192.168.0.20
+*Masque : 255.255.255.0
+*Passerelle : 192.168.0.15
+*DNS1 : 192.168.0.15
+*DNS2 : 192.168.0.15
 
 Une fois les paramètres réseaux configurés sur la Wii vous pouvez effectuer un test de connexion. Pour que le test soit concluant soyez sur de ne PAS être connecté à Internet.
 
-Regardez les logs de votre serveur, lors du test de connexion vous devriez voir apparaitre le paquet de test de connexion de la Wii. Si c'est le cas, la Wii vous renverra un test de connexion réussi. Dans le cas contraire vérifiez la connexion Wifi et/ou vos paramètres réseau. 
+Regardez les logs de votre serveur, lors du test de connexion vous devriez voir apparaitre le paquet de test de connexion de la Wii. Si c'est le cas, la Wii vous renverra un test de connexion réussi. Dans le cas contraire vérifiez la connexion Wifi et/ou vos paramètres réseau. (il est préférable de faire un test sur une connexion câblée avec l’adaptateur réseau Wii USB a RJ-45).
   
-ATTENTION : vous ne pouvez pas vous connectez a votre serveur WFC avec un profile de sauvegarde créé sur les serveurs de Nintendo. Vous devez effacer votre sauvegarde (Wii) / profile (sur DS) et en créer un nouveau.
+ATTENTION : vous ne pouvez pas vous connectez à votre serveur WFC avec un profile de sauvegarde créé sur les serveurs de Nintendo. Vous devez effacer votre sauvegarde (Wii) / profile (sur DS) et en créer un nouveau.
