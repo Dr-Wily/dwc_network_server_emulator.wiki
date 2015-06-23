@@ -1,11 +1,9 @@
-**Other languages:**  [[中文|Home (中文)]], [[Русский|Home (Русский)]]
-  
-Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.  
+Un serveur de test est disponible à l'adresse suivante **104.131.93.87**. Ce serveur est encore en cours de dévellopement et peut être redémarré à tout moment.  
 
-Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii/Wii U, your console must be able to run homebrew.
+Soyez certain d'avoir effacer votre sauvegarde WFC avant de vous conencter. Vous devez créer une nouvelle sauvegare pour les jeu Wii et un nouveau profile pour les jeux DS. Pour la DS, une Action Replay DS(i), un Linker ou un émulateur est requis. Pour la Wii/Wii U, le Homebrew Channel doit être installé.
 
 ### Troubleshooting
-If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
+Si vous rencontré le moindre problème et que vous obtenez un code d'erreur allez voir à la page [[Troubleshooting]].
 
 ### Nintendo DS/DSi/3DS/2DS Configuration
 1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the WfcPatcher (see below).  
