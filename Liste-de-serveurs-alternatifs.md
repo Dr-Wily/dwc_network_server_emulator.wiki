@@ -1,9 +1,10 @@
-**This is a page dedicated to a list of current servers that use ALTWFC's source code. **
+**Cette page est dédiée aux serveurs alternatif utilisant le code source ALTWFC. **
 
-**NOTE TO ANYONE EDITING THIS PAGE:**
-**There's a formatting convention needed to make everything look consistent.**
-*NOTE: Matchmaking may or may not work properly for you while using these servers. A fix is being worked on as soon as a dev can help implement or test
-Now for the official list of servers : (will be updated constantly)
+**NOTE A CEUX VOULANT ÉDITER CETTE PAGE:**
+**Il y a une convention a suivre pour que cette page soit lisible. Merci de respecter le format**
+*NOTE: sur certains jeux la création de salle de jeu pourrait ne pas fonctionner. N'hésitez pas a nous remontez les erreurs.
+
+Voici la liste des serveurs : (La liste est mise à jour régulièrement)
 
 --------------------------------------------------------------------------------------------------------------
 
