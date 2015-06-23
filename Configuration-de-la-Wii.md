@@ -1,4 +1,4 @@
-Pour que le jeu en LAN puisse fonctionné avec la Wii plusieurs choses sont a installer :
+Pour que le jeu en LAN puisse fonctionner avec la Wii plusieurs choses sont a installer :
 
 * Le hack Letter Bomb
 * La chaine Homebrew Channel
