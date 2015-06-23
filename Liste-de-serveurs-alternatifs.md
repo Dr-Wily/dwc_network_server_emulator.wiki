@@ -1,8 +1,8 @@
 **Cette page est dédiée aux serveurs alternatif utilisant le code source ALTWFC. **
 
-**NOTE A CEUX VOULANT ÉDITER CETTE PAGE:**
+**NOTE : A CEUX VOULANT ÉDITER CETTE PAGE:**
 **Il y a une convention a suivre pour que cette page soit lisible. Merci de respecter le format**
-*NOTE: sur certains jeux la création de salle de jeu pourrait ne pas fonctionner. N'hésitez pas a nous remontez les erreurs.*
+**NOTE: sur certains jeux la création de salle de jeu pourrait ne pas fonctionner. N'hésitez pas a nous remontez les erreurs.**
 
 Voici la liste des serveurs : (La liste est mise à jour régulièrement)
 
