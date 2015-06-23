@@ -1,46 +1,28 @@
-Un serveur de test est disponible à l'adresse suivante **104.131.93.87**. Ce serveur est encore en cours de dévellopement et peut être redémarré à tout moment.  
+Un serveur de test est disponible à l'adresse suivante **104.131.93.87**. Ce serveur est encore en cours de développement et peut être redémarré à tout moment.
 
-Soyez certain d'avoir effacer votre sauvegarde WFC avant de vous conencter. Vous devez créer une nouvelle sauvegare pour les jeu Wii et un nouveau profile pour les jeux DS. Pour la DS, une Action Replay DS(i), un Linker ou un émulateur est requis. Pour la Wii/Wii U, le Homebrew Channel doit être installé.
+Bien que ce dépôt soit une copie de celui de Polaris, il est plus spécialement dédié à Mario Kart Wii (la version de Mario Kart DS possède un mode LAN et n'a donc pas besoin du serveur pour le jeu en local).
 
-### Troubleshooting
+Soyez certain d'avoir effacé votre sauvegarde WFC avant de vous connecter. Vous devez créer une nouvelle sauvegarde pour les jeu Wii et un nouveau profile pour les jeux DS. Pour la DS, une Action Replay DS(i), un Linker ou un émulateur est requis. Pour la Wii/Wii U, le Homebrew Channel doit être installé.
+
+### Problèmes / codes d'erreurs 
 Si vous rencontré le moindre problème et que vous obtenez un code d'erreur allez voir à la page [[Troubleshooting]].
 
-### Nintendo DS/DSi/3DS/2DS Configuration
-1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the WfcPatcher (see below).  
-2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
-3. Choose "Options".  
-4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game. 
-5. Set up a new wireless access point connection.  
-6. Set "Auto-obtain DNS" to "No" and insert **104.131.93.87** into both Primary DNS and Secondary DNS. Leave "Auto-obtain IP" on "Yes". (See picture 2.)  
-7. Save your settings and exit the menu.  
-![](http://i.imgur.com/DurhBxs.png)![](http://i.imgur.com/x7dfPVw.png)
-
-#### Action Replay DS(i)  
-Action Replay DS(i) codes are the most reliable method to bypass server verification. These will also allow retail cards to connect to the new server. You will need an Action Replay DS(i), flashcard or emulator to use these. For now, you will also need the ROM of the game you want to use. Almost every game, if not all, should be compatible at this point.  
-
-1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
-2. Drag and drop the ROM file onto WfcReplay.exe.
-3. Use the code from the text file that was created in the same folder as the ROM.
-
-#### ROM patcher
-If you can't or don't want to use Action Replay cheats, you can patch your game directly.
-
-1. Download the most recent version of WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
-2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
-3. Use ROM file that now has (AltWfc) at the end of its filename.
 
 ### Nintendo Wii/Wii U Configuration  
-**NOTE:** You must have a homebrew-capable Wii/Wii U to use the custom server; i.e., the Homebrew Channel must be installed (note that this voids your warranty). You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
+**NOTE :** Vous devez préalablement installé la chaine Homebrew Channel. Sachez que l'installation de cette chaine annule la garantie de votre console. Y comlpris celle de la WiiU avec la Virtual Wii. Il est conseillé d'effectuer un backup de la NAND de votre Wii (la mémoire interne de la console) si vous conservez vos sauvegardes. En effet, vous devez effacer votre sauvegarde de Mario Kart Wii sans quoi vous ne pourez pas vous connecté au serveur WFC. Pour vous connecter au serveur de test :
 
-1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
-2. Set "Auto-obtain DNS" to "No".  
-3. Insert **104.131.93.87** into Primary DNS and Secondary DNS.  
-4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.  
-5. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
-6. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
+1. Allez dans les paramètres internet de votre the Wii/Wii U.  
+2. Réglez le paramétrage automatique des DNS  sur "non".  
+3. Insérez **104.131.93.87** pour le DNS primaire et secondaire.  
+4. Sauvegardez les paramètres et effectuez un test de connexion. La Wii devrait un test résussi. Sur la WiiU vous pouvez choisir "Fin" pour passer le test de connexion. Sur Wii le test de connexion est obligatoire pour valider la connexion à utilisée par les jeux.  
+5. Installez [brainslug](http://save-nintendo-wifi.com/brainslug.zip) sur votre SD card. Il vous suffit de l'extraire à la racine de votre SD card. (ne fonctionne pas depuis une clef USB). Brainslug va patcher votre jeu à la volée pour désactiver le SSL afin d'utiliser des serveurs WFC alternatif. Brainslug est dédier aux jeu originaux.   
+6. Démarrez Brainslug à partir du Homebrew Channel et insérez le DVD du jeu dans la Wii.  
 
-#### USB Loader
-USB Loader GX has a build in fix for the use of servers like wiimmfi, but is disabled by default so you will have to enable it.
-Or you can use the Ocarina code instead (since Brainslug is for disks only) (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
+#### USB Loader GX
+Brainslug ne sert que pour les jeux originaux sur DVD. Si vous utiliser une clef USB ou une carte SD pour démarrer vos jeux sur la Wii il faudra alors utiliser le patch "_no SSL_" d'USB Loader GX.
 
-If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)  
+USB Loader GX Intègre ce patch qui désactive les transactions SSL, il est désactivé par défaut vous devez l'activer. Soit via la configuration générale du loader ("_paramètre du loader_" s'applique a tous les jeux) soit dans la configuration spécifique au jeu, s'applique à un seul jeu.
+
+Une autre méthode pour désactiver la cryptage SSL consiste à utiliser les code Ocarina (merci à FIX94 de GBAtemp pour avoir trouvé ce code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
+
+La désactivation du cryptage SSL est obligatoire pour que la connexion aux serveurs alternatifs puisse s’effectuer correctement.
